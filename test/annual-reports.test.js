@@ -1,0 +1,39 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { applyAnnualReport } from "../src/data/annualReports.js";
+import { applyPublishedData } from "../src/data/publishedData.js";
+import { agreeReadings, verifyExtraction } from "../scripts/uk-reports/verify.mjs";
+
+const row = (total, bonus = "250", name = "Ann Smith") => ({ rows: [{ name, role: "Chief Executive Officer", type: "executive", year: 2025, page: 1, unit: 1000,
+  components: [{ label: "Salary", printed: "1,000", bucket: "salary" }, { label: "Bonus", printed: bonus, bucket: "bonus" }], total_printed: total }] });
+const pages = ["Audited Salary Bonus Total\nAnn Smith 1,000 250 1,250"];
+
+test("accepts a pay row only when it is on the cited page and adds up", () => {
+  assert.equal(verifyExtraction(row("1,250"), pages).accepted[0].total, 1250000);
+  assert.match(verifyExtraction(row("1,300"), pages).problems[0], /not on page/);
+  assert.match(verifyExtraction(row("250"), pages).problems[0], /add up/);
+  assert.match(verifyExtraction(row("1,250", "250", "Bob Jones"), pages).problems[0], /name/);
+});
+
+test("keeps only what both readings agree on", () => {
+  const { accepted } = verifyExtraction(row("1,250"), pages);
+  assert.equal(agreeReadings(accepted, accepted).accepted.length, 1);
+  assert.equal(agreeReadings(accepted, [{ ...accepted[0], bonus: 0 }]).accepted.length, 0);
+});
+
+test("adds report years beside a sourced manual year and keeps the pay currency", () => {
+  const report = { yearEnd: "2025-12-31", currency: "USD", sourceUrl: "https://example.org/report.pdf", checkedAt: "2026-12-24T00:00:00Z", vote: { pct: 91.2 },
+    people: [{ name: "Ann Smith", role: "Chief Executive Officer", type: "executive", years: {
+      2024: { year: 2024, salary: 9, total: 9, page: 3 }, 2025: { year: 2025, salary: 10, total: 20, page: 3 } } }] };
+  const seed = { id: "example", index: "FTSE100", currency: "USD", sector: "Banks", directors: [{ id: "old", name: "Ann Smith", type: "executive", years: {
+    2024: { source: "manual", sourceUrl: "https://example.org/2024.pdf", totalCompensation: 8 } } }] };
+  const company = applyAnnualReport(seed, report);
+  assert.equal(company.directors[0].id, "old");
+  assert.equal(company.directors[0].years[2024].totalCompensation, 8);
+  assert.equal(company.directors[0].years[2025].sourceUrl, "https://example.org/report.pdf#page=3");
+  assert.equal(company.directors[0].years[2025].sayOnPayPct, 91.2);
+  const item = { id: "example", company: "Example", index: "FTSE100", currency: "GBP", sector: "GB00B1YW4409" };
+  const [published] = applyPublishedData([company], [{ index: "FTSE100", constituents: [item], records: {}, checks: {} }]);
+  assert.equal(published.currency, "USD");
+  assert.equal(published.sector, "Banks");
+});
