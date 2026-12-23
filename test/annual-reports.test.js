@@ -4,6 +4,7 @@ import { applyAnnualReport } from "../src/data/annualReports.js";
 import { applyPublishedData } from "../src/data/publishedData.js";
 import { latestUsage, reasonToStop } from "../scripts/uk-reports/budget.mjs";
 import { agreeReadings, verifyExtraction } from "../scripts/uk-reports/verify.mjs";
+import { addToReading, parseNotes } from "../scripts/uk-reports/notes.mjs";
 
 const row = (total, bonus = "250", name = "Ann Smith") => ({ rows: [{ name, role: "Chief Executive Officer", type: "executive", year: 2025, page: 1, unit: 1000,
   components: [{ label: "Salary", printed: "1,000", bucket: "salary" }, { label: "Bonus", printed: bonus, bucket: "bonus" }], total_printed: total }] });
