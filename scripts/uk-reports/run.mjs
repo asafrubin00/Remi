@@ -2,6 +2,7 @@ import { execFile, spawn } from "node:child_process";
 import { mkdir, readFile, writeFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
+import { readUsage, reasonToStop } from "./budget.mjs";
 import { parseNotes } from "./notes.mjs";
 import { agreeReadings, candidatePages, verifyExtraction } from "./verify.mjs";
 
@@ -11,7 +12,7 @@ const root = path.resolve(here, "../..");
 const work = process.env.UK_REPORTS_DIR || "/tmp/remi-uk-reports";
 const codex = process.env.CODEX_BIN || "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex";
 const model = process.env.CODEX_MODEL || "gpt-6.1-sol";
-const parallel = Number(process.env.PARALLEL || 5);
+const parallel = ["find", "extract"].includes(process.argv[2]) ? 1 : Number(process.env.PARALLEL || 5); // Codex: one job at a time
 const reading = process.env.READING === "2" ? "extract-2" : "extract";
 const force = process.env.FORCE === "1";
 const today = new Date().toISOString().slice(0, 10);
@@ -40,9 +41,19 @@ async function pool(items, task) {
   }));
 }
 
-function askCodex({ name, prompt, schema, cwd, web }) {
+let lastJob = null;
+async function askCodex(job) {
+  const usage = await readUsage();
+  const stop = reasonToStop({ usage, now: new Date(), after: lastJob, cap: Number(process.env.CODEX_CAP), from: process.env.CODEX_FROM, until: process.env.CODEX_UNTIL });
+  if (stop) { log("CODEX STOPPED:", stop); process.exit(0); }
+  log("weekly usage", `${usage.week}%`, "before", job.name);
+  lastJob = new Date();
+  return runCodex(job);
+}
+
+function runCodex({ name, prompt, schema, cwd, web }) {
   const output = file("logs", `${name}.json`);
-  const args = ["exec", "--ephemeral", "--ignore-user-config", "--skip-git-repo-check", "-m", model,
+  const args = ["exec", "--ignore-user-config", "--skip-git-repo-check", "-m", model,
     "--effort", process.env.EFFORT || "low", "-s", "read-only", "--web-search", web ? "live" : "disabled",
     "-C", cwd, "--output-schema", path.join(here, schema), "-o", output, "--json", "-"];
   return new Promise((resolve, reject) => {

@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { applyAnnualReport } from "../src/data/annualReports.js";
 import { applyPublishedData } from "../src/data/publishedData.js";
+import { latestUsage, reasonToStop } from "../scripts/uk-reports/budget.mjs";
 import { agreeReadings, verifyExtraction } from "../scripts/uk-reports/verify.mjs";
 
 const row = (total, bonus = "250", name = "Ann Smith") => ({ rows: [{ name, role: "Chief Executive Officer", type: "executive", year: 2025, page: 1, unit: 1000,
@@ -43,4 +44,18 @@ test("adds report years beside a sourced manual year and keeps the pay currency"
   const [published] = applyPublishedData([company], [{ index: "FTSE100", constituents: [item], records: {}, checks: {} }]);
   assert.equal(published.currency, "USD");
   assert.equal(published.sector, "Banks");
+});
+
+test("starts a Codex job only inside the hours and under the cap", () => {
+  const line = (timestamp, week) => JSON.stringify({ timestamp, payload: { rate_limits: { primary: { used_percent: 1, window_minutes: 300 }, secondary: { used_percent: week, window_minutes: 10080 } } } });
+  const usage = latestUsage([line("2026-12-23T23:05:00Z", 84), line("2026-12-23T23:00:00Z", 83), "broken"]);
+  assert.equal(usage.week, 84);
+  const base = { usage, now: new Date("2026-12-23T23:10:00Z"), cap: 93, from: "2026-12-23T22:56:00Z", until: "2026-12-24T03:30:00Z" };
+  assert.equal(reasonToStop(base), null);
+  assert.match(reasonToStop({ ...base, now: new Date("2026-12-23T22:00:00Z") }), /too early/);
+  assert.match(reasonToStop({ ...base, now: new Date("2026-12-24T03:30:00Z") }), /no new job/);
+  assert.match(reasonToStop({ ...base, usage: { ...usage, week: 93 } }), /cap/);
+  assert.match(reasonToStop({ ...base, usage: null }), /can't read/);
+  assert.match(reasonToStop({ ...base, after: new Date("2026-12-23T23:06:00Z") }), /no usage record/);
+  assert.match(reasonToStop({ ...base, cap: NaN }), /must be set/);
 });
