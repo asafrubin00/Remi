@@ -32,8 +32,8 @@ function printedOnPage(printed, page) {
 export function verifyExtraction(result, pages) {
   const accepted = [];
   const problems = [];
-  const unit = Number(result.unit);
   for (const row of result.rows) {
+    const unit = Number(row.unit);
     const label = `${row.name} ${row.year}`;
     const reject = (reason) => problems.push(`${label}: ${reason}`);
     const page = pages[row.page - 1];

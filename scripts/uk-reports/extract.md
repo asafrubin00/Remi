@@ -15,14 +15,14 @@ One row for each person and each year:
   - ned_fees: all fees of a non-executive director or chair
   - Non-executive benefits and expenses go in pension_benefits_other.
 - total_printed: the single total figure exactly as printed. If a table has no total, or the fees are its only number, repeat the fee as the total.
+- unit: 1, 1000 or 1000000, depending on whether that row's table is printed in units, thousands or millions.
 - part_year_note: a few words if the person served only part of that year, such as "Joined 1 May 2025", otherwise null.
 
 If the table shows a total before and after a deduction or waiver, use the reported single figure and explain in notes.
 
 Also give:
 - year_end: the report's financial year end, YYYY-MM-DD.
-- currency: the ISO currency the tables are printed in, such as GBP, USD or EUR.
-- unit: 1, 1000 or 1000000, depending on whether the tables are in units, thousands or millions. If the two tables use different units, use the unit of the executive table and leave the other table's rows out, and say so in notes.
+- currency: the ISO currency the tables are printed in, such as GBP, USD or EUR. If one table uses a different currency from the executive table, leave its rows out and say so in notes.
 - pay_ratio: the CEO pay ratio to the median (50th percentile) UK employee for the report year, with its page, or null if there is none.
 - notes: anything a reader must know, such as restated figures or missing tables. Use null if there is nothing.
 
