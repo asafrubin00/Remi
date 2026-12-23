@@ -23,14 +23,18 @@ const exists = (name) => stat(name).then((info) => info.size > 0, () => false);
 const readJson = (name) => readFile(name, "utf8").then(JSON.parse, () => null);
 const log = (...parts) => console.log(new Date().toISOString().slice(11, 19), ...parts);
 
-for (const name of ["find", "pdf", "text", "extract", "extract-2", "votes", "logs"]) await mkdir(file(name), { recursive: true });
+for (const name of ["find", "pdf", "text", "extract", "extract-2", "votes", "logs", "empty"]) await mkdir(file(name), { recursive: true });
 
 async function pool(items, task) {
   let cursor = 0;
   await Promise.all(Array.from({ length: Math.min(parallel, items.length) }, async () => {
     while (cursor < items.length) {
       const item = items[cursor++];
-      try { await task(item); } catch (error) { log("FAILED", item.id || item.name, error.message.slice(0, 300)); }
+      try { await task(item); } catch (error) {
+        const limited = error.message.includes("usage limit");
+        log(limited ? "USAGE LIMIT" : "FAILED", item.id || item.name, limited ? error.message.match(/try again at [^."]*/)?.[0] : error.message.slice(0, 200));
+        if (limited) cursor = items.length;
+      }
     }
   }));
 }
@@ -38,7 +42,7 @@ async function pool(items, task) {
 function askCodex({ name, prompt, schema, cwd, web }) {
   const output = file("logs", `${name}.json`);
   const args = ["exec", "--ephemeral", "--ignore-user-config", "--skip-git-repo-check", "-m", model,
-    "--effort", process.env.EFFORT || "medium", "-s", "read-only", "--web-search", web ? "live" : "disabled",
+    "--effort", process.env.EFFORT || "low", "-s", "read-only", "--web-search", web ? "live" : "disabled",
     "-C", cwd, "--output-schema", path.join(here, schema), "-o", output, "--json", "-"];
   return new Promise((resolve, reject) => {
     const child = spawn(codex, args, { stdio: ["pipe", "pipe", "pipe"] });
@@ -64,7 +68,7 @@ const stages = {
     const wanted = [];
     for (const item of companies) if (force || !(await exists(file("find", `${item.id}.json`)))) wanted.push(item);
     const batches = [];
-    for (let i = 0; i < wanted.length; i += 5) batches.push({ name: `find-${wanted[i].id}`, items: wanted.slice(i, i + 5) });
+    for (let i = 0; i < wanted.length; i += 1) batches.push({ name: `find-${wanted[i].id}`, items: wanted.slice(i, i + 1) });
     const template = await readFile(path.join(here, "find.md"), "utf8");
     await pool(batches, async ({ name, items }) => {
       const list = items.map((item) => `- id: ${item.id} | ${item.company} | LSE ticker ${item.ticker} | ISIN ${item.sector}`).join("\n");
@@ -110,11 +114,10 @@ const stages = {
       if (!force && (await exists(out))) return;
       if (!(await exists(file("text", `${item.id}.txt`)))) return;
       const pages = (await readFile(file("text", `${item.id}.txt`), "utf8")).split("\f");
-      const folder = file("pages", item.id);
-      await mkdir(folder, { recursive: true });
-      await Promise.all(pages.map((text, index) => writeFile(path.join(folder, `${index + 1}.txt`), text)));
-      const result = await askCodex({ name: `${reading}-${item.id}`, schema: "extract.schema.json", cwd: folder, web: false,
-        prompt: template.replaceAll("{{COMPANY}}", item.company).replace("{{PAGES}}", candidatePages(pages).join(", ")) });
+      const chosen = candidatePages(pages);
+      const excerpt = chosen.map((page) => `===== PDF PAGE ${page} =====\n${pages[page - 1].replace(/ {4,}/g, "    ").replace(/\n{3,}/g, "\n\n")}`).join("\n");
+      const result = await askCodex({ name: `${reading}-${item.id}`, schema: "extract.schema.json", cwd: file("empty"), web: false,
+        prompt: template.replaceAll("{{COMPANY}}", item.company).replace("{{PAGES}}", () => excerpt) });
       await writeFile(out, JSON.stringify(result, null, 2));
       const check = verifyExtraction(result, pages);
       log("read", item.id, `accepted ${check.accepted.length}, problems ${check.problems.length}`);

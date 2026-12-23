@@ -13,7 +13,7 @@ export function parsePrinted(value) {
 }
 
 export function candidatePages(pages) {
-  return pages.map((text, index) => {
+  const ranked = pages.map((text, index) => {
     const body = flat(text);
     const hits = (pattern) => (body.match(pattern) || []).length;
     const numbers = hits(new RegExp(`(?:^| )${money}(?= |$)`, "g"));
@@ -21,7 +21,15 @@ export function candidatePages(pages) {
       3 * Math.min(2, hits(/non-executive directors?['’]? (?:fees|remuneration)/gi)) + 4 * Math.min(2, hits(/pay ratio/gi)) +
       2 * Math.min(3, hits(/annual bonus|LTIP|taxable benefits/gi)) + Math.min(4, numbers / 15);
     return { page: index + 1, score };
-  }).filter((item) => item.score >= 10).sort((a, b) => b.score - a.score).slice(0, 18).map((item) => item.page).sort((a, b) => a - b);
+  }).filter((item) => item.score >= 10).sort((a, b) => b.score - a.score);
+  // Tables often run on to the next page, so keep the page after each of the best ones.
+  const chosen = new Set();
+  for (const { page } of ranked) {
+    if (chosen.size >= 14) break;
+    chosen.add(page);
+    if (page < pages.length && chosen.size < 8) chosen.add(page + 1);
+  }
+  return [...chosen].sort((a, b) => a - b);
 }
 
 function printedOnPage(printed, page) {
