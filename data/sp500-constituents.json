@@ -1,6 +1,6 @@
 {
   "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
-  "fetchedAt": "2026-11-19T07:02:41.803Z",
+  "fetchedAt": "2026-12-23T18:43:00.279Z",
   "count": 503,
   "constituents": [
     {
@@ -102,20 +102,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
     },
     {
-      "id": "aes-corporation",
-      "company": "AES Corporation",
-      "ticker": "AES",
-      "cik": "0000874761",
-      "index": "SP500",
-      "sector": "Utilities",
-      "subIndustry": "Independent Power Producers & Energy Traders",
-      "headquarters": "Arlington, Virginia",
-      "dateAdded": "1998-10-02",
-      "founded": "1981",
-      "currency": "USD",
-      "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-    },
-    {
       "id": "aflac",
       "company": "Aflac",
       "ticker": "AFL",
@@ -195,20 +181,6 @@
       "subIndustry": "Specialty Chemicals",
       "headquarters": "Charlotte, North Carolina",
       "dateAdded": "2016-07-01",
-      "founded": "1994",
-      "currency": "USD",
-      "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-    },
-    {
-      "id": "alexandria-real-estate-equities",
-      "company": "Alexandria Real Estate Equities",
-      "ticker": "ARE",
-      "cik": "0001035443",
-      "index": "SP500",
-      "sector": "Real Estate",
-      "subIndustry": "Office REITs",
-      "headquarters": "Pasadena, California",
-      "dateAdded": "2017-03-20",
       "founded": "1994",
       "currency": "USD",
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
@@ -872,20 +844,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
     },
     {
-      "id": "bio-techne",
-      "company": "Bio-Techne",
-      "ticker": "TECH",
-      "cik": "0000842023",
-      "index": "SP500",
-      "sector": "Health Care",
-      "subIndustry": "Life Sciences Tools & Services",
-      "headquarters": "Minneapolis, Minnesota",
-      "dateAdded": "2021-08-30",
-      "founded": "1976",
-      "currency": "USD",
-      "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-    },
-    {
       "id": "biogen",
       "company": "Biogen",
       "ticker": "BIIB",
@@ -1386,6 +1344,20 @@
       "headquarters": "Stamford, Connecticut",
       "dateAdded": "2016-09-08",
       "founded": "1993",
+      "currency": "USD",
+      "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+    },
+    {
+      "id": "cheniere-energy",
+      "company": "Cheniere Energy",
+      "ticker": "LNG",
+      "cik": "0000003570",
+      "index": "SP500",
+      "sector": "Energy",
+      "subIndustry": "Oil & Gas Storage & Transportation",
+      "headquarters": "Houston, Texas",
+      "dateAdded": "2026-12-21",
+      "founded": "1996",
       "currency": "USD",
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
     },
@@ -4526,20 +4498,6 @@
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
     },
     {
-      "id": "mosaic-company-the",
-      "company": "Mosaic Company (The)",
-      "ticker": "MOS",
-      "cik": "0001285785",
-      "index": "SP500",
-      "sector": "Materials",
-      "subIndustry": "Fertilizers & Agricultural Chemicals",
-      "headquarters": "Tampa, Florida",
-      "dateAdded": "2011-09-26",
-      "founded": "2004 (1865 / 1909)",
-      "currency": "USD",
-      "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-    },
-    {
       "id": "motorola-solutions",
       "company": "Motorola Solutions",
       "ticker": "MSI",
@@ -5534,6 +5492,20 @@
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
     },
     {
+      "id": "rocket-companies",
+      "company": "Rocket Companies",
+      "ticker": "RKT",
+      "cik": "0001805284",
+      "index": "SP500",
+      "sector": "Financials",
+      "subIndustry": "Commercial & Residential Mortgage Finance",
+      "headquarters": "Detroit, Michigan",
+      "dateAdded": "2026-12-04",
+      "founded": "1985",
+      "currency": "USD",
+      "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+    },
+    {
       "id": "rockwell-automation",
       "company": "Rockwell Automation",
       "ticker": "ROK",
@@ -5544,6 +5516,20 @@
       "headquarters": "Milwaukee, Wisconsin",
       "dateAdded": "2000-03-12",
       "founded": "1903",
+      "currency": "USD",
+      "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+    },
+    {
+      "id": "roivant-sciences",
+      "company": "Roivant Sciences",
+      "ticker": "ROIV",
+      "cik": "0001635088",
+      "index": "SP500",
+      "sector": "Health Care",
+      "subIndustry": "Biotechnology",
+      "headquarters": "New York City, New York",
+      "dateAdded": "2026-12-21",
+      "founded": "2014",
       "currency": "USD",
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
     },
@@ -5726,6 +5712,20 @@
       "headquarters": "Santa Clara, California",
       "dateAdded": "2019-11-21",
       "founded": "2003",
+      "currency": "USD",
+      "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+    },
+    {
+      "id": "sharkninja",
+      "company": "SharkNinja",
+      "ticker": "SN",
+      "cik": "0001957132",
+      "index": "SP500",
+      "sector": "Consumer Discretionary",
+      "subIndustry": "Household Appliances",
+      "headquarters": "Needham, Massachusetts",
+      "dateAdded": "2026-12-02",
+      "founded": "1994",
       "currency": "USD",
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
     },
