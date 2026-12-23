@@ -2,6 +2,7 @@ import { execFile, spawn } from "node:child_process";
 import { mkdir, readFile, writeFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
+import { parseNotes } from "./notes.mjs";
 import { agreeReadings, candidatePages, verifyExtraction } from "./verify.mjs";
 
 const run = promisify(execFile);
@@ -80,6 +81,14 @@ function politely(url, task) {
 }
 
 const stages = {
+  // Readings typed up by hand (or by Claude) in readings.txt, instead of by Codex.
+  async notes() {
+    for (const [id, result] of parseNotes(await readFile(path.join(here, "readings.txt"), "utf8"))) {
+      if (only.length && !only.includes(id)) continue;
+      await writeFile(file("extract", `${id}.json`), JSON.stringify(result, null, 2));
+    }
+  },
+
   async find() {
     const wanted = [];
     for (const item of companies) if (force || !(await exists(file("find", `${item.id}.json`)))) wanted.push(item);
@@ -181,10 +190,10 @@ const stages = {
       const again = await readJson(file("extract-2", `${id}.json`));
       const one = verifyExtraction(result, pages);
       const two = again && verifyExtraction(again, pages);
-      const both = two ? agreeReadings(one.accepted, two.accepted) : { accepted: [], problems: ["no second reading yet"] };
+      const both = two ? agreeReadings(one.accepted, two.accepted) : { accepted: one.accepted, problems: [] };
       const vote = await readJson(file("votes", `${id}.json`));
       const url = await readFile(file("text", `${id}.url`), "utf8");
-      report[id] = { sourceUrl: url, reportYearEnd: result.year_end, currency: result.currency, payRatio: again?.pay_ratio?.median === result.pay_ratio?.median ? result.pay_ratio : null,
+      report[id] = { sourceUrl: url, reportYearEnd: result.year_end, currency: result.currency, payRatio: !again || again.pay_ratio?.median === result.pay_ratio?.median ? result.pay_ratio : null, readings: again ? 2 : 1,
         vote: vote?.confirmed ? { pct: found.say_on_pay_pct, url: found.vote_url, agm: found.agm_date } : null,
         notes: [result.notes, again?.notes], accepted: both.accepted, problems: [...one.problems, ...(two?.problems || []).map((text) => `(2nd) ${text}`), ...both.problems] };
     }
@@ -195,6 +204,6 @@ const stages = {
   }
 };
 
-if (!stages[stage]) throw new Error("Use find, fetch, extract, votes or verify");
+if (!stages[stage]) throw new Error("Use find, fetch, extract, notes, votes or verify");
 await stages[stage]();
 log("DONE", stage);

@@ -1,0 +1,35 @@
+@balfour-beatty 2025-12-31 GBP 1
+e p148 Philip Hoare | Group Chief Executive | 2025 s264091 o6846 o18486 b168124 b168124 o2313064 = 2938735 (Joined the board 8 September 2025; includes buy-out awards)
+e p148 Philip Harrison | Chief Financial Officer | 2025 s591429 o11982 o41400 b375395 b375395 l1458678 = 2854278 | 2024 s509175 o14980 o35642 b355877 b355877 l1311252 = 2582803
+e p148 Leo Quinn | Former Group Chief Executive | 2025 s616900 o14689 o43183 b765265 l2875691 = 4315728 (Left the board 8 September 2025) | 2024 s878300 o20980 o61481 b607149 b607149 l2676030 = 4851089
+n p148 Charles Allen | Chair | 2025 f329450 o6510 = 335960 | 2024 f318375 o19679 = 338054
+n p148 Gabrielle Costigan | Non-Executive Director | 2025 f90325 o3530 = 93855 | 2024 f68674 o3213 = 71887
+n p148 Anne Drinkwater | Non-Executive Director | 2025 f101275 o36375 = 137650 | 2024 f94172 o21165 = 115337
+n p148 Louise Hardy | Non-Executive Director | 2025 f84375 o3945 = 88320 | 2024 f81550 o4118 = 85688
+n p148 Michael Lucki | Former Non-Executive Director | 2025 f25815 o52 = 25867 (Left the board 8 May 2025) | 2024 f71350 o21720 = 93070
+n p148 Robert MacLeod | Non-Executive Director | 2025 f90325 o6530 = 96855 | 2024 f68674 o6220 = 74894
+n p148 Barbara Moorhouse | Non-Executive Director | 2025 f73825 o4160 = 77985 | 2024 f71350 o7358 = 78708
+n p148 Rudolph Wynter | Non-Executive Director | 2025 f73825 o19402 = 93227 | 2024 f6063 = 6063
+@easyjet 2026-09-30 GBP 1000
+e p71 Kenton Jarvis | Chief Executive Officer | 2026 s832 o41 b639 l779 o51 = 2342 | 2025 s743 o33 b968 l684 o46 o1 = 2475
+e p71 Jan De Raeymaeker | Chief Financial Officer | 2026 s562 o6 b376 o35 o90 = 1069 | 2025 s388 o3 b405 o23 o126 = 945
+n p71 Sir Stephen Hester | Chair | 2026 f383 = 383 | 2025 f367 = 367
+n p71 Catherine Bradley | Non-Executive Director | 2026 f92 = 92 | 2025 f86 = 86
+n p71 Julie Chakraverty | Non-Executive Director | 2026 f95 = 95 | 2025 f59 = 59
+n p71 Sue Clark | Non-Executive Director | 2026 f131 = 131 | 2025 f115 = 115
+n p71 Ryanne van der Eijk | Non-Executive Director | 2026 f88 = 88 | 2025 f79 = 79
+n p71 Harald Eisenächer | Non-Executive Director | 2026 f105 = 105 | 2025 f87 = 87
+n p71 Elyes Mrad | Non-Executive Director | 2026 f80 = 80 | 2025 f26 = 26
+n p71 David Robbie | Non-Executive Director | 2026 f105 = 105 | 2025 f96 = 96
+@ithaca-energy 2025-12-31 GBP 1000
+e p130 Yaniv Friedman | Executive Chairman | 2025 s467 o339 b578 o61 o5 = 1449 | 2024 s227 o184 b207 o30 o1 = 649 (Joined the board 28 June 2024)
+e p130 Luciano Vasques | Chief Executive Officer | 2025 s600 o122 b694 o80 o1 = 1496 | 2024 s148 o154 b133 o17 = 452 (Joined the board 3 October 2024)
+e p130 Iain Lewis | Chief Financial Officer | 2025 s400 o9 b463 l385 o54 o6 = 1316 | 2024 s483 o11 b435 o65 o5 = 999
+n p140 David Blackwood | Non-Executive Director | 2025 f115 = 115 | 2024 f104 = 104
+n p140 Lynne Clow | Non-Executive Director | 2025 f115 = 115 | 2024 f104 = 104
+n p140 Assaf Ginzburg | Non-Executive Director | 2025 f93 = 93 | 2024 f79 = 79
+n p140 Deborah Gudgeon | Non-Executive Director | 2025 f115 = 115 | 2024 f104 = 104
+n p140 Tamir Polikar | Non-Executive Director | 2025 f92 = 92
+n p140 Idan Wallace | Non-Executive Director | 2025 f79 = 79 | 2024 f78 = 78
+n p140 Zvika Zivlin | Non-Executive Director | 2025 f138 = 138 | 2024 f72 o5 = 77 (Joined the board 16 May 2024)
+n p140 Geraldine Murphy | Non-Executive Director | 2025 f21 = 21 (Joined the board 1 October 2025)
