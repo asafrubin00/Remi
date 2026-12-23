@@ -159,8 +159,12 @@ const stages = {
         }
         text = text.replace(/<[^>]+>|&nbsp;/g, " ").replace(/\s+/g, " ");
         const digits = String(found.say_on_pay_pct).replace(".", "\\.");
-        const near = new RegExp(`remuneration.{0,400}?(?<![\\d.])${digits}0*(?!\\d)`, "i");
-        confirmed = near.test(text);
+        // The figure can sit just before or just after the name of the resolution, depending on the table.
+        const figure = new RegExp(`(?<![\\d.])${digits}0*(?!\\d)`, "g");
+        confirmed = [...text.matchAll(figure)].some(({ index }) => {
+          const around = text.slice(Math.max(0, index - 250), index + 250);
+          return /(?:remuneration|compensation)/i.test(around) && /report/i.test(around);
+        });
       } catch (error) { reason = error.message.split("\n").at(-2)?.slice(0, 160) || "could not open the page"; }
       await writeFile(file("votes", `${id}.json`), JSON.stringify({ confirmed, reason: confirmed ? null : reason }));
       log(confirmed ? "vote confirmed" : "vote NOT confirmed", id, found.say_on_pay_pct, confirmed ? "" : reason);
