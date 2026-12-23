@@ -402,3 +402,27 @@ n p108 x1 Tushar Morzaria | Non-Executive Director | 2025 f164750 o294 = 165044 
 n p108 x1 Laura Wade-Gery | Non-Executive Director | 2025 f229125 o2376 = 231501 | 2024 f188051 o2333 = 190384
 e p98 Jeff Davies | Former Group Chief Financial Officer | 2025 s736 o24 o74 b0 l0 = 834 (Board service ended 10 December 2025) | 2024 s684 o24 o68 b583 l0 = 1359
 e p98 Andrew Kail | Group Chief Financial Officer | 2025 s67 o7 o7 b79 l0 = 160 (Joined 1 December 2025)
+@hiscox 2025-12-31 GBP 1 add
+e p7 Aki Hussain | Group Chief Executive Officer | 2025 s836875 o10485 o75642 b2450000 l2237886 = 5610888 | 2024 s813000 o11149 o73906 b2325000 l1369707 o4636 = 4597398
+e p7 Paul Cooper | Group Chief Financial Officer | 2025 s572500 o9762 o51747 b1625000 l1409856 o142194 = 3811059 | 2024 s561563 o9217 o39266 b1600000 l1091705 o548254 = 3850005
+e p7 Joanne Musselle | Group Chief Underwriting Officer | 2025 s572500 o10817 o53028 b2100000 l1409856 o4599 = 4150800 | 2024 s561563 o9621 o52262 b2000000 l958774 = 3582220
+@hsbc 2025-12-31 GBP 1000 add
+n p238 Geraldine Buckingham | Non-Executive Director | 2025 f283 o14 = 297 | 2024 f270 o3 = 273
+n p238 Rachel Duan | Non-Executive Director | 2025 f268 o13 = 281 | 2024 f255 o3 = 258
+n p238 Dame Carolyn Fairbairn | Non-Executive Director | 2025 f337 o15 = 352 | 2024 f292 o5 = 297
+n p238 James Forese | Non-Executive Director | 2025 f817 o34 = 851 | 2024 f801 o4 = 805
+n p238 Ann Godbehere | Non-Executive Director | 2025 f737 o44 = 781 | 2024 f389 = 389
+n p238 Steven Guggenheimer | Non-Executive Director | 2025 f268 o22 = 290 | 2024 f259 o4 = 263
+n p238 José Antonio Meade Kuribreña | Non-Executive Director | 2025 f268 o51 = 319 | 2024 f253 o7 = 260
+n p238 Kalpana Morparia | Non-Executive Director | 2025 f268 o21 = 289 | 2024 f248 o1 = 249
+n p238 Eileen Murray | Non-Executive Director | 2025 f386 o30 = 416 | 2024 f331 = 331
+n p238 Brendan Nelson | Group Chairman | 2025 f783 o80 = 863 (Group Chairman from 1 October 2025) | 2024 f329 o38 = 367
+n p238 Swee Lian Teo | Non-Executive Director | 2025 f298 o28 = 326 | 2024 f256 = 256
+n p238 Sir Mark Tucker | Former Group Chairman | 2025 f1125 o62 = 1187 (Stepped down 30 September 2025) | 2024 f1500 o145 = 1645
+@polar-capital-technology-trust 2026-04-30 GBP 1
+n p84 Catherine Cripps | Chair | 2026 f67200 = 67200 | 2025 f65500 = 65500
+n p84 Jane Pearce | Chair of the Audit Committee | 2026 f46000 o3381 = 49381 | 2025 f44500 o3562 = 48062
+n p84 Tim Cruttenden | Senior Independent Director | 2026 f41200 = 41200 | 2025 f40200 = 40200
+n p84 Charles Park | Non-Executive Director | 2026 f37000 o288 = 37288 | 2025 f36000 = 36000
+n p84 Stephen White | Non-Executive Director | 2026 f37000 = 37000 | 2025 f36000 = 36000
+n p84 Adiba Ighodaro | Non-Executive Director | 2026 f37000 o134 = 37134 | 2025 f14908 = 14908 (Appointed 3 December 2024)
