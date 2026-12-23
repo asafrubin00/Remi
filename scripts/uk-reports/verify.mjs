@@ -53,7 +53,9 @@ export function verifyExtraction(result, pages) {
     if (![1, 1000, 1000000].includes(unit)) { reject("unknown unit"); continue; }
     const nearby = flat([pages[row.page - 2], page, pages[row.page]].join(" "));
     const nearbyWords = new Set(words(nearby));
-    if (!surnames(row.name).some((word) => nearbyWords.has(word))) { reject("name is not on the page"); continue; }
+    // A footnote letter can be stuck to the surname ("Chisholmg").
+    const named = (word) => nearbyWords.has(word) || (word.length > 4 && [..."abcdefghijkl"].some((mark) => nearbyWords.has(word + mark)));
+    if (!surnames(row.name).some(named)) { reject("name is not on the page"); continue; }
     const missing = [...row.components.map((item) => item.printed), row.total_printed].filter((value) => !printedOnPage(value, page));
     // A footnote mark can be stuck to the figure ("3575" for 357 with note 5). Allow that only when the parts add up exactly.
     const values = row.components.map((item) => parsePrinted(item.printed));
@@ -72,6 +74,7 @@ export function verifyExtraction(result, pages) {
       const items = parts.filter((item) => item.bucket === name);
       return items.length ? Math.round(items.reduce((value, item) => value + item.value, 0) * unit) : null;
     };
+    if (total === 0) continue; // Not on the board that year.
     accepted.push({ name: row.name, role: row.role, type: row.type, year: row.year, page: row.page, partYear: row.part_year_note || null,
       salary: bucket("salary"), bonus: bucket("bonus"), ltip: bucket("ltip"), pensionBenefits: bucket("pension_benefits_other"),
       fees: bucket("ned_fees"), total: Math.round(total * unit) });
