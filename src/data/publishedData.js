@@ -1,5 +1,6 @@
 import { normalizeDirectorNameKey } from "./governanceData.js";
 
+const ISIN = /^[A-Z]{2}[A-Z0-9]{9}\d$/;
 const SNAPSHOT_BASE = "https://raw.githubusercontent.com/asafrubin00/Remi/main/data/";
 
 export async function loadPublishedData(index, signal) {
@@ -20,7 +21,7 @@ export function mergeCompanyRecords(previous, incoming) {
     const existing = directors.get(key);
     const years = { ...existing?.years, ...person.years };
     for (const [year, record] of Object.entries(existing?.years || {})) {
-      if (record.source === "manual" && record.sourceUrl) years[year] = record;
+      if (["manual", "annual-report"].includes(record.source) && record.sourceUrl) years[year] = record;
     }
     const newer = latestYear(person) >= latestYear(existing);
     directors.set(key, { ...(newer ? person : existing), id: existing?.id || `${incoming.id}:${key}`, years });
@@ -46,6 +47,9 @@ export function applyPublishedData(seed, snapshots) {
       companies.set(item.id, {
         directors: [], ...merged, ...item, archived: false,
         company: merged?.company || item.company,
+        // Index membership lists give the listing currency, not the currency pay is reported in.
+        currency: merged?.currency || item.currency,
+        sector: ISIN.test(item.sector) ? merged?.sector || "Unknown" : item.sector,
         refresh: snapshot.checks[item.id] || null
       });
     }

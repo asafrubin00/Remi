@@ -43,10 +43,14 @@ function tableRows($, table) {
 function parseFtse100(html) {
   const $ = cheerio.load(html);
   let rows = [];
+  let sectorColumn = -1;
   $("table.wikitable").each((_, table) => {
     const candidate = tableRows($, table);
     const header = candidate[0]?.map((cell) => cell.toLowerCase()) || [];
-    if (header.includes("company") && header.includes("ticker")) rows = candidate.slice(1);
+    if (header.includes("company") && header.includes("ticker")) {
+      rows = candidate.slice(1);
+      sectorColumn = header.findIndex((cell) => cell.includes("sector"));
+    }
   });
 
   return rows
@@ -55,7 +59,7 @@ function parseFtse100(html) {
       company: cleanText(row[0]),
       ticker: cleanText(row[1]).replace(/\./g, ""),
       index: "FTSE100",
-      sector: cleanText(row[2]) || "Unknown",
+      sector: cleanText(row[sectorColumn]) || "Unknown",
       currency: "GBP",
       source: SOURCES.ftse100
     }))

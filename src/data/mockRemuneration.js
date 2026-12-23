@@ -1,4 +1,5 @@
 import { enrichGovernanceData } from "./governanceData.js";
+import { applyAnnualReport } from "./annualReports.js";
 import { getVerifiedFtseRecord } from "./manualVerifiedFtse.js";
 import { ftse100Constituents, sp500Constituents } from "./constituents.generated.js";
 
@@ -342,7 +343,7 @@ for (const company of baseCompanies) companiesById.set(company.id, { ...companie
 
 export const companies = [...companiesById.values()].map((company) => {
   const verified = getVerifiedFtseRecord(company.id);
-  return enrichGovernanceData(verified?.id === company.id ? { ...company, ...verified, ticker: company.ticker } : company);
+  return applyAnnualReport(enrichGovernanceData(verified?.id === company.id ? { ...company, ...verified, ticker: company.ticker } : company));
 });
 
 export function allDirectors(dataset = companies) {
