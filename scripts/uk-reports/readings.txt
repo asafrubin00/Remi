@@ -85,6 +85,18 @@ n p249 Ian Tyler | Non-Executive Director | 2025 f219 = 219 | 2024 f215 o1 = 216
 n p249 Anne Wade | Non-Executive Director | 2025 f148 = 148
 @antofagasta-plc 2025-12-31 USD 1000
 e p153 Iván Arriagada | Chief Executive Officer | 2025 s1324 o136 b2374 l1216 l3647 = 8697 | 2024 s1213 o212 b1867 l1043 l1226 = 5561
+n p157 Jean-Paul Luksic | Chair | 2025 f1015 o34 = 1049 | 2024 f1015 o24 = 1039
+n p157 Ramón Jara | Non-Executive Director | 2025 f1096 o97 = 1193 | 2024 f1070 o104 = 1174
+n p157 Juan Claro | Non-Executive Director | 2025 f280 o25 = 305 | 2024 f280 o23 = 303
+n p157 Andrónico Luksic C | Non-Executive Director | 2025 f260 o3 = 263 | 2024 f260 o3 = 263
+n p157 Francisca Castro | Non-Executive Director | 2025 f351 o41 = 392 | 2024 f358 o34 = 392
+n p157 Michael Anglin | Non-Executive Director | 2025 f335 o13 = 348 | 2024 f335 o14 = 349
+n p157 Tony Jensen | Non-Executive Director | 2025 f332 o15 = 347 | 2024 f332 o17 = 349
+n p157 Maria Eugenia Parot | Non-Executive Director | 2025 f335 o17 = 352 | 2024 f320 o13 = 333
+n p157 Heather Lawrence | Non-Executive Director | 2025 f300 o6 = 306 | 2024 f298 o12 = 310
+n p157 Tracey Kerr | Non-Executive Director | 2025 f300 o4 = 304 | 2024 f265 o7 = 272 (Joined the board 29 January 2024)
+n p157 Ignacio Bustamante | Non-Executive Director | 2025 f143 = 143 (Joined the board 1 July 2025)
+n p157 Vivianne Blanlot | Former Non-Executive Director | 2025 f75 o2 = 77 (Left the board 31 March 2025) | 2024 f315 o12 = 327
 @astrazeneca 2025-12-31 GBP 1000
 e p99 Pascal Soriot | Chief Executive Officer | 2025 s1545 o143 o170 b4259 l11579 = 17696 | 2024 s1486 o138 o163 b3499 l11345 = 16631
 e p99 Aradhana Sarin | Chief Financial Officer | 2025 s990 o10 o109 b1603 l5134 = 7846 | 2024 s951 o14 o105 b1494 l5030 = 7594
@@ -102,3 +114,72 @@ n p108 Nazneen Rahman | Non-Executive Director | 2025 f233 = 233 | 2024 f200 = 2
 n p108 Marcus Wallenberg | Non-Executive Director | 2025 f168 = 168 | 2024 f155 = 155
 n p108 Deborah DiSanzo | Former Non-Executive Director | 2025 f41 = 41 (Left the board 11 April 2025) | 2024 f140 = 140
 n p108 Andreas Rummelt | Former Non-Executive Director | 2025 f40 = 40 (Left the board 11 April 2025) | 2024 f135 = 135
+@autotrader-group 2026-03-31 GBP 1000
+e p78 Nathan Coe | Chief Executive Officer | 2026 s711 o1 b425 l454 o50 = 1641 | 2025 s682 o1 b452 l1222 o47 = 2404
+e p78 Jamie Warner | Chief Financial Officer | 2026 s442 o1 o2 b229 l198 o31 = 903 | 2025 s417 o1 o2 b243 l532 o29 = 1224
+e p78 Catherine Faiers | Former Chief Operating Officer | 2026 s276 o1 o19 = 296 (Left the board 9 December 2025) | 2025 s380 o1 b219 l508 o25 = 1133
+n p78 Matt Davies | Chair | 2026 f340 = 340 | 2025 f332 = 332
+n p78 Jasvinder Gakhal | Non-Executive Director | 2026 f67 = 67 | 2025 f65 = 65
+n p78 Geeta Gopalan | Non-Executive Director | 2026 f98 = 98 | 2025 f76 = 76 (Joined the board 1 May 2024)
+n p78 Amanda James | Non-Executive Director | 2026 f86 = 86 | 2025 f59 = 59 (Joined the board 1 July 2024)
+n p78 Jeni Mundy | Former Non-Executive Director | 2026 f40 = 40 (Left the board 18 September 2025) | 2025 f80 = 80
+n p78 Sigga Sigurdardottir | Former Non-Executive Director | 2026 f31 = 31 (Left the board 18 September 2025) | 2025 f65 = 65
+n p78 Megan Quinn | Non-Executive Director | 2026 f60 = 60 (Joined the board 1 July 2025)
+n p78 Adam Jay | Non-Executive Director | 2026 f50 = 50 (Joined the board 1 July 2025)
+n p78 Jill Easterbrook | Former Non-Executive Director | 2025 f36 = 36 (Left the board 19 September 2024)
+n p78 David Keens | Former Non-Executive Director | 2025 f41 = 41 (Left the board 19 September 2024)
+@aviva 2025-12-31 GBP 1000 ratio 203 p143
+e p133 Amanda Blanc | Group Chief Executive Officer | 2025 s1204 o55 o147 b2464 l5895 = 9764 | 2024 s1110 o71 o137 b2194 l4320 = 7831
+e p133 Charlotte Jones | Group Chief Financial Officer | 2025 s746 o20 o91 b1125 l2484 = 4466 | 2024 s728 o15 o90 b1014 l1770 = 3616
+n p140 George Culmer | Chair | 2025 f558 o25 = 583 | 2024 f550 o26 = 576
+n p140 Cheryl Agius | Non-Executive Director | 2025 f146 f205 o10 o12 = 373 | 2024 f76 f125 o5 o3 = 210 (Joined the board 21 May 2024; includes subsidiary board fees)
+n p140 Ian Clark | Non-Executive Director | 2025 f127 f152 o8 o5 = 292 | 2024 f101 f122 o3 o2 = 229 (Joined the board 11 March 2024; includes subsidiary board fees)
+n p140 Patrick Flynn | Non-Executive Director | 2025 f218 o8 = 226 | 2024 f214 o7 = 221
+n p140 Shonaid Jemmett-Page | Non-Executive Director | 2025 f183 o12 = 195 | 2024 f178 o9 = 187
+n p140 Mohit Joshi | Non-Executive Director | 2025 f107 o2 = 109 | 2024 f105 o1 = 106
+n p140 Pippa Lambert | Non-Executive Director | 2025 f162 o11 = 173 | 2024 f156 o7 = 164
+n p140 Jim McConville | Non-Executive Director | 2025 f167 f152 o25 o15 = 360 | 2024 f163 f150 o28 o14 = 355
+n p140 Michael Mire | Non-Executive Director | 2025 f107 o5 = 112 | 2024 f104 o3 = 106
+n p140 Neil Morrison | Non-Executive Director | 2025 f107 f130 o73 = 310 | 2024 f57 f41 o30 = 128 (Joined the board 17 June 2024; includes subsidiary board fees)
+@babcock-international 2026-03-31 GBP 1000
+e p169 David Lockwood | Chief Executive Officer | 2026 s926 o120 o93 b820 l6852 l69 = 8880 | 2025 s883 o120 o88 b795 b530 l4732 l33 = 7181
+e p169 David Mellors | Chief Financial Officer | 2026 s638 o15 o64 b564 l3972 l40 = 5293 | 2025 s609 o15 o61 b548 b365 l3313 l23 = 4934
+e p169 Harry Holt | Deputy Chief Executive Officer | 2026 s108 o21 o11 b56 b37 = 233 (From 1 February 2026)
+n p173 Dame Ruth Cairnie | Chair | 2026 f368 = 368 | 2025 f346 = 346
+n p173 Carl-Peter Forster | Senior Independent Director | 2026 f93 f15 = 108 | 2025 f76 f15 = 91
+n p173 Lord Parker | Non-Executive Director | 2026 f74 f15 = 89 | 2025 f65 f15 = 80
+n p173 John Ramsay | Non-Executive Director | 2026 f82 f18 = 100 | 2025 f65 f23 = 88
+n p173 Jane Moriarty | Non-Executive Director | 2026 f82 = 82 | 2025 f65 = 65
+n p173 Sir Kevin Smith | Non-Executive Director | 2026 f74 = 74 | 2025 f65 = 65
+n p173 Claudia Natanson | Non-Executive Director | 2026 f82 = 82 | 2025 f65 = 65
+n p173 Aedamar Comiskey | Non-Executive Director | 2026 f47 = 47 (Joined the board 1 September 2025)
+n p173 Lucy Dimes | Former Non-Executive Director | 2026 f33 = 33 (Left the board 25 September 2025) | 2025 f65 = 65
+@barclays 2025-12-31 GBP 1000
+e p177 C.S. Venkatakrishnan | Group Chief Executive | 2025 s2063 o155 o76 b3299 l9452 = 15045 | 2024 s2935 o147 o95 b2219 l6226 = 11622
+e p177 Anna Cross | Group Finance Director | 2025 s1262 o94 o29 b1971 l5614 = 8970 | 2024 s1837 o92 o15 b1336 = 3280
+n p195 Nigel Higgins | Chair | 2025 f925 o12 = 937 | 2024 f857 o9 = 866
+n p195 Robert Berry | Non-Executive Director | 2025 f328 = 328 | 2024 f288 = 288
+n p195 Tim Breedon | Former Non-Executive Director | 2025 f136 = 136 (Left the board 30 April 2025) | 2024 f396 = 396
+n p195 Dawn Fitzpatrick | Non-Executive Director | 2025 f263 = 263 | 2024 f233 = 233
+n p195 Mary Francis | Non-Executive Director | 2025 f222 = 222 | 2024 f218 = 218
+n p195 Brian Gilvary | Non-Executive Director | 2025 f246 = 246 | 2024 f241 = 241
+n p195 Sir John Kingman | Non-Executive Director | 2025 f601 = 601 | 2024 f589 = 589
+n p195 Diony Lebot | Non-Executive Director | 2025 f103 = 103 (Joined the board 17 March 2025)
+n p195 Mary Mack | Non-Executive Director | 2025 f76 = 76 (Joined the board 1 June 2025)
+n p195 Marc Moses | Non-Executive Director | 2025 f253 = 253 | 2024 f193 = 193
+n p195 Diane Schueneman | Former Non-Executive Director | 2025 f37 = 37 (Left the board 31 January 2025) | 2024 f425 = 425
+n p195 Brian Shea | Non-Executive Director | 2025 f211 = 211 | 2024 f77 = 77
+n p195 Julia Wilson | Non-Executive Director | 2025 f366 = 366 | 2024 f338 = 338
+@barratt-redrow 2026-06-28 GBP 1000
+e p134 David Thomas | Chief Executive | 2026 s883 o30 b748 l168 o88 = 1917 | 2025 s857 o29 b1006 l331 o86 = 2309
+e p134 Steven Boyes | Former Chief Operating Officer | 2025 s692 o14 b812 l267 o69 = 1853
+e p134 Mike Scott | Former Chief Financial Officer | 2026 s203 o9 o20 = 232 (Left the board 13 November 2025) | 2025 s528 o21 b619 l204 o53 = 1424
+e p134 Matthew Pratt | Former Executive Director | 2025 s521 o17 b981 o52 = 1571 (Joined the board 4 October 2024)
+n p135 Caroline Silver | Chair | 2026 f385 = 385 | 2025 f373 = 373
+n p135 Katie Bickerstaffe | Non-Executive Director | 2026 f102 = 102 | 2025 f99 = 99
+n p135 Nicky Dulieu | Non-Executive Director | 2026 f109 = 109 | 2025 f70 = 70 (Joined the board 4 October 2024)
+n p135 Jasi Halai | Non-Executive Director | 2026 f97 = 97 | 2025 f84 = 84
+n p135 Geeta Nanda | Non-Executive Director | 2026 f103 = 103 | 2025 f60 = 60 (Joined the board 4 October 2024)
+n p135 Nigel Webb | Non-Executive Director | 2026 f100 = 100 | 2025 f81 = 81
+n p135 Chris Weston | Non-Executive Director | 2026 f88 = 88 | 2025 f99 = 99
+n p135 Jock Lennox | Former Non-Executive Director | 2026 f42 = 42 (Left the board 5 November 2025) | 2025 f117 = 117
