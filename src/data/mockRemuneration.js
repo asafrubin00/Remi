@@ -341,9 +341,12 @@ const companiesById = new Map();
 for (const company of constituentCompanies) companiesById.set(company.id, company);
 for (const company of baseCompanies) companiesById.set(company.id, { ...companiesById.get(company.id), ...company });
 
+const constituentSectors = new Map(ftse100Constituents.map((item) => [normaliseConstituentId(item), item.sector]));
+
 export const companies = [...companiesById.values()].map((company) => {
   const verified = getVerifiedFtseRecord(company.id);
-  return applyAnnualReport(enrichGovernanceData(verified?.id === company.id ? { ...company, ...verified, ticker: company.ticker } : company));
+  const record = applyAnnualReport(enrichGovernanceData(verified?.id === company.id ? { ...company, ...verified, ticker: company.ticker } : company));
+  return constituentSectors.has(company.id) ? { ...record, sector: constituentSectors.get(company.id) } : record;
 });
 
 export function allDirectors(dataset = companies) {
