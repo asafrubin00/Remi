@@ -360,3 +360,43 @@ n p92 Rosemary Hilary | Former Non-Executive Director | 2025 f208703 o446 = 2091
 n p92 John Hitchins | Non-Executive Director | 2025 f275677 o359 = 276036 | 2024 f199747 = 199747
 n p92 Penny James | Non-Executive Director | 2025 f55548 o27 = 55575 (Joined the board 1 July 2025)
 n p92 Lesley-Ann Nash | Former Non-Executive Director | 2025 f50637 = 50637 (Left the board 13 May 2025) | 2024 f132875 o966 = 133841
+
+# Tables Codex didn't get to see: added to its readings.
+@pearson-plc 2025-12-31 GBP 1000 ratio 51.6 p25 add
+e p19 Omar Abbosh | Chief Executive | 2025 s1017 o86 o163 b1533 = 2798 | 2024 s982 o77 o157 b1878 l0 o13276 = 16370 (Appointed 8 January 2024)
+e p19 Sally Johnson | Chief Financial Officer | 2025 s609 o24 o97 b0 l0 = 730 | 2024 s570 o16 o91 b735 l1576 = 2988
+n p22 Omid Kordestani | Chair | 2025 f500 o17 = 517 | 2024 f500 o45 = 545
+n p22 Sherry Coutu CBE | Non-Executive Director | 2025 f106 o14 = 119 | 2024 f106 o17 = 123
+n p22 Alison Dolan | Non-Executive Director | 2025 f95 o1 = 96 | 2024 f92 o2 = 94
+n p22 Alex Hardiman | Non-Executive Director | 2025 f94 o54 = 148 | 2024 f93 o18 = 111
+n p22 Arden Hoffman | Non-Executive Director | 2025 f50 o10 = 61 (Joined 1 June 2025)
+n p22 Esther Lee | Non-Executive Director | 2025 f92 o20 = 112 | 2024 f88 o15 = 103
+n p22 Costis Maglaras | Non-Executive Director | 2025 f12 o0 = 12 (Joined 1 November 2025)
+n p22 Graeme Pitkethly | Deputy Chair and Senior Independent Director | 2025 f175 o23 = 198 | 2024 f152 o12 = 165
+n p22 Annette Thomas | Non-Executive Director | 2025 f105 o23 = 127 | 2024 f103 o12 = 115
+n p22 Lincoln Wallen | Non-Executive Director | 2025 f94 o27 = 121 | 2024 f93 o13 = 106
+@natwest-group 2025-12-31 GBP 1000 ratio 117 p69 add
+n p62 Rick Haythornthwaite | Group Chair | 2025 f817 o124 = 941 | 2024 f596 o68 = 664 (Joined 8 January 2024, Chair from 15 April 2024)
+n p62 Josh Critchley | Non-Executive Director | 2025 f15 o1 = 16 (Joined 3 November 2025)
+n p62 Frank Dangeard | Former Non-Executive Director | 2025 f91 o0 = 91 (Stepped down 23 April 2025) | 2024 f287 o3 = 290
+n p62 Roisin Donnelly | Non-Executive Director | 2025 f176 o6 = 182 | 2024 f147 o6 = 153
+n p62 Patrick Flynn | Non-Executive Director | 2025 f244 o11 = 255 | 2024 f216 o9 = 225
+n p62 Geeta Gopalan | Non-Executive Director | 2025 f198 o5 = 202 | 2024 f44 o3 = 47
+n p62 Yasmin Jetha | Non-Executive Director | 2025 f160 o3 = 163 | 2024 f153 o4 = 157
+n p62 Stuart Lewis | Non-Executive Director | 2025 f223 o5 = 228 | 2024 f216 o6 = 222
+n p62 Mark Seligman | Former Non-Executive Director | 2025 f53 o1 = 54 (Retired 31 March 2025) | 2024 f211 o9 = 220
+n p62 Gill Whitehead | Non-Executive Director | 2025 f158 o8 = 166 (Joined 8 January 2025)
+n p62 Lena Wilson | Non-Executive Director | 2025 f285 o17 = 303 | 2024 f248 o23 = 271
+@legal-and-general 2025-12-31 GBP 1000 ratio 43 p111 add
+n p108 x1 Sir John Kingman | Chair | 2025 f620333 o803 = 621136 | 2024 f609125 o2419 = 611544
+n p108 x1 Henrietta Baldock | Non-Executive Director | 2025 f334079 o1459 = 335538 | 2024 f222479 o2774 = 225253
+n p108 x1 Clare Bousfield | Non-Executive Director | 2025 f181700 o502 = 182202 | 2024 f9458 = 9458
+n p108 x1 Philip Broadley | Former Non-Executive Director | 2025 f98167 o1696 = 99863 (Resigned 31 August 2025) | 2024 f145479 o3335 = 148814
+n p108 x1 Carolyn Johnson | Non-Executive Director | 2025 f155500 o19336 = 174836 | 2024 f117979 o52453 = 170432
+n p108 x1 Mark Jordy | Non-Executive Director | 2025 f307615 o103 = 307718
+n p108 x1 Nilufer Kheraj | Non-Executive Director | 2025 f152750 o719 = 153469 | 2024 f160479 = 160479
+n p108 x1 Lesley Knox | Former Non-Executive Director | 2025 f176023 o2364 = 178387 (Resigned from the Group Board 21 May 2025) | 2024 f278229 o4547 = 282776
+n p108 x1 George Lewis | Non-Executive Director | 2025 f254750 o24962 = 279712 | 2024 f233527 o48223 = 281750
+n p108 x1 Ric Lewis | Non-Executive Director | 2025 f97625 o217 = 97842 | 2024 f98729 = 98729
+n p108 x1 Tushar Morzaria | Non-Executive Director | 2025 f164750 o294 = 165044 | 2024 f157813 o430 = 158243
+n p108 x1 Laura Wade-Gery | Non-Executive Director | 2025 f229125 o2376 = 231501 | 2024 f188051 o2333 = 190384

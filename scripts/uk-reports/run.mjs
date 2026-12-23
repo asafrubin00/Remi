@@ -3,7 +3,7 @@ import { mkdir, readFile, writeFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
 import { readUsage, reasonToStop } from "./budget.mjs";
-import { parseNotes } from "./notes.mjs";
+import { addToReading, parseNotes } from "./notes.mjs";
 import { agreeReadings, candidatePages, verifyExtraction } from "./verify.mjs";
 
 const run = promisify(execFile);
@@ -96,7 +96,9 @@ const stages = {
   async notes() {
     for (const [id, result] of parseNotes(await readFile(path.join(here, "readings.txt"), "utf8"))) {
       if (only.length && !only.includes(id)) continue;
-      await writeFile(file("extract", `${id}.json`), JSON.stringify(result, null, 2));
+      const existing = result.add && (await readJson(file("extract", `${id}.json`)));
+      if (result.add && !existing) { log("no reading to add to", id); continue; }
+      await writeFile(file("extract", `${id}.json`), JSON.stringify(existing ? addToReading(existing, result) : result, null, 2));
     }
   },
 

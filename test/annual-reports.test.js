@@ -71,3 +71,11 @@ test("marks people the latest report no longer lists as former", () => {
   assert.equal(role("Cara Gap"), "Chief Financial Officer");
   assert.equal(role("Dan Lee"), "Chair");
 });
+
+test("adds typed rows to an existing reading without duplicating people", () => {
+  const typed = parseNotes("@x 2025-12-31 GBP 1000 add\nn p5 Ann Smith | Chair | 2025 f10 = 10").get("x");
+  const reading = { pay_ratio: { median: 9, page: 1 }, rows: [{ type: "non-executive", name: "Ann Smith", year: 2025 }, { type: "executive", name: "Bob Jones", year: 2025 }] };
+  const once = addToReading(reading, typed);
+  assert.deepEqual(addToReading(once, typed).rows.map((row) => row.name), ["Bob Jones", "Ann Smith"]);
+  assert.equal(once.pay_ratio.median, 9);
+});

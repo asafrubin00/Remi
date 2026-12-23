@@ -4,6 +4,7 @@
 //   n p110 Dame Anita Frew | Chair | 2025 f702 o10 = 712 | 2024 f572 o7 = 579
 // s salary, b bonus, l long-term, o pension, benefits and other, f non-executive fees.
 // x1 after the page sets the unit for that line, for a table printed in whole pounds.
+// `add` at the end of the company line adds these people to a Codex reading instead of replacing it.
 // A year can end with a note in brackets, such as (Joined 1 May 2025).
 const buckets = { s: "salary", b: "bonus", l: "ltip", o: "pension_benefits_other", f: "ned_fees" };
 const printed = (value) => {
@@ -20,10 +21,10 @@ export function parseNotes(text) {
     const line = raw.trim();
     if (!line || line.startsWith("#")) continue;
     const fail = (reason) => { throw new Error(`readings.txt line ${index + 1}: ${reason}`); };
-    const head = line.match(/^@(\S+) (\d{4}-\d\d-\d\d) ([A-Z]{3}) (\d+)(?: ratio ([\d.]+) p(\d+))?$/);
+    const head = line.match(/^@(\S+) (\d{4}-\d\d-\d\d) ([A-Z]{3}) (\d+)(?: ratio ([\d.]+) p(\d+))?( add)?$/);
     if (head) {
       unit = Number(head[4]);
-      current = { year_end: head[2], currency: head[3], rows: [], pay_ratio: head[5] ? { median: Number(head[5]), page: Number(head[6]) } : null, notes: null };
+      current = { year_end: head[2], currency: head[3], rows: [], pay_ratio: head[5] ? { median: Number(head[5]), page: Number(head[6]) } : null, notes: null, ...(head[7] && { add: true }) };
       companies.set(head[1], current);
       continue;
     }
@@ -42,4 +43,11 @@ export function parseNotes(text) {
     }
   }
   return companies;
+}
+
+// Puts typed rows into an existing reading. A typed row wins over a read one for the same person and year.
+export function addToReading(reading, { add, rows, pay_ratio: ratio }) {
+  const key = (row) => `${row.type}|${row.name}|${row.year}`;
+  const typed = new Set(rows.map(key));
+  return { ...reading, pay_ratio: ratio || reading.pay_ratio, rows: [...reading.rows.filter((row) => !typed.has(key(row))), ...rows] };
 }
