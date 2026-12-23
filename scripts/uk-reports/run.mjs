@@ -63,6 +63,22 @@ function askCodex({ name, prompt, schema, cwd, web }) {
   });
 }
 
+// One request at a time to each site, with a gap, so that nobody's server is hammered.
+const siteQueue = new Map();
+const siteBlocked = new Set();
+function politely(url, task) {
+  const { host } = new URL(url);
+  const turn = (siteQueue.get(host) || Promise.resolve()).then(async () => {
+    if (siteBlocked.has(host)) throw new Error(`${host} asked us to slow down earlier in this run`);
+    try { return await task(); } catch (error) {
+      if (/error: (429|503)|Failed to connect/.test(error.message)) siteBlocked.add(host);
+      throw error;
+    } finally { await new Promise((resolve) => setTimeout(resolve, 20000)); }
+  });
+  siteQueue.set(host, turn.catch(() => {}));
+  return turn;
+}
+
 const stages = {
   async find() {
     const wanted = [];
@@ -89,9 +105,9 @@ const stages = {
       const pdf = file("pdf", `${id}.pdf`);
       for (const url of [found.report_url, ...found.alternative_urls].filter((value) => /^https:\/\//.test(value || ""))) {
         try {
-          await run("curl", ["-sSL", "--fail", "--proto", "=https", "--proto-redir", "=https", "--compressed", "--max-time", "240", "--max-filesize", "150000000",
+          await politely(url, () => run("curl", ["-sSL", "--fail", "--proto", "=https", "--proto-redir", "=https", "--compressed", "--max-time", "240", "--max-filesize", "150000000",
             "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15",
-            "-o", pdf, "--", url]);
+            "-o", pdf, "--", url]));
           if (!(await readFile(pdf)).subarray(0, 1024).includes("%PDF")) throw new Error("not a PDF");
           await run("pdftotext", ["-layout", pdf, file("text", `${id}.tmp`)]);
           const text = await readFile(file("text", `${id}.tmp`), "utf8");
@@ -128,13 +144,14 @@ const stages = {
   async votes() {
     await pool(companies, async ({ id }) => {
       const found = await readJson(file("find", `${id}.json`));
+      if (!force && (await readJson(file("votes", `${id}.json`)))?.confirmed) return;
       if (found?.say_on_pay_pct == null || !/^https:\/\//.test(found.vote_url || "")) return;
       const page = file("votes", `${id}.raw`);
       let confirmed = false;
       let reason = "percentage not on the page";
       try {
-        await run("curl", ["-sSL", "--fail", "--proto", "=https", "--proto-redir", "=https", "--compressed", "--max-time", "90", "--max-filesize", "50000000",
-          "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15", "-o", page, "--", found.vote_url]);
+        await politely(found.vote_url, () => run("curl", ["-sSL", "--fail", "--proto", "=https", "--proto-redir", "=https", "--compressed", "--max-time", "90", "--max-filesize", "50000000",
+          "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15", "-o", page, "--", found.vote_url]));
         let text = await readFile(page, "utf8");
         if (text.slice(0, 1024).includes("%PDF")) {
           await run("pdftotext", ["-layout", page, `${page}.txt`]);
