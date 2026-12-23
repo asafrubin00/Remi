@@ -1,3 +1,7 @@
+import { createAnalyzeGuard } from "./_analyze-guard.js";
+
+const guard = createAnalyzeGuard();
+
 const system = `You are Remi, an expert remuneration analyst. You provide concise, 
 plain-English analysis of executive and non-executive pay data. 
 Write in flowing prose, maximum 150 words. No bullet points. No headers. 
@@ -11,6 +15,13 @@ const model = "claude-haiku-4-5-20251001";
 export default async function handler(request, response) {
   if (request.method !== "POST") {
     response.status(405).json({ error: "Method not allowed" });
+    return;
+  }
+
+  const refusal = guard(request);
+  if (refusal) {
+    console.warn("[api/analyze] Refused", refusal.reason);
+    response.status(refusal.status).json({ analysis: "Analysis unavailable." });
     return;
   }
 
