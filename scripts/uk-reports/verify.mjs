@@ -2,7 +2,8 @@ const money = String.raw`\(?-?[£$€]?\d[\d,]*(?:\.\d+)?\)?`;
 const flat = (value) => String(value).replace(/\s+/g, " ");
 const words = (value) => String(value).normalize("NFKD").replace(/\p{M}/gu, "").replace(/[^\p{L}]+/gu, " ").toLowerCase().trim().split(" ");
 const titles = new Set(["sir", "dame", "lord", "lady", "baroness", "dr", "professor", "the", "rt", "hon", "obe", "cbe", "mbe", "of"]);
-const surnames = (name) => words(name).filter((word) => !titles.has(word)).slice(1);
+// "Lord Parker" has no first name to drop, so a single remaining word is the surname.
+const surnames = (name) => { const rest = words(name).filter((word) => !titles.has(word)); return rest.length > 1 ? rest.slice(1) : rest; };
 
 export function parsePrinted(value) {
   const text = String(value ?? "").replace(/[£$€,\s]/g, "").replace(/(?<=\d)[a-z]?p$/i, "");
@@ -32,12 +33,12 @@ export function candidatePages(pages) {
   return [...chosen].sort((a, b) => a - b);
 }
 
-function printedOnPage(printed, page) {
+function printedOnPage(printed, page, footnote = "") {
   const digits = String(printed).replace(/[£$€\s()-]/g, "");
   // Codex writes "0" for a dash, so a zero can't be looked up. The total check still catches a wrong one.
   if (!/[1-9]/.test(digits)) return true;
   const escaped = digits.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  return new RegExp(`(?<![\\d.,])${escaped}(?![\\d]|[.,]\\d)`).test(page);
+  return new RegExp(`(?<![\\d.,])${escaped}${footnote}(?![\\d]|[.,]\\d)`).test(page);
 }
 
 export function verifyExtraction(result, pages) {
@@ -54,7 +55,11 @@ export function verifyExtraction(result, pages) {
     const nearbyWords = new Set(words(nearby));
     if (!surnames(row.name).some((word) => nearbyWords.has(word))) { reject("name is not on the page"); continue; }
     const missing = [...row.components.map((item) => item.printed), row.total_printed].filter((value) => !printedOnPage(value, page));
-    if (missing.length) { reject(`not on page ${row.page}: ${missing.join(", ")}`); continue; }
+    // A footnote mark can be stuck to the figure ("3575" for 357 with note 5). Allow that only when the parts add up exactly.
+    const values = row.components.map((item) => parsePrinted(item.printed));
+    const exact = Math.abs(values.reduce((sum, value) => sum + value, 0) - parsePrinted(row.total_printed)) < 0.001;
+    const absent = missing.filter((value) => !(exact && value !== row.total_printed && printedOnPage(value, page, "[1-9]")));
+    if (absent.length) { reject(`not on page ${row.page}: ${absent.join(", ")}`); continue; }
     const parts = row.components.map((item) => ({ bucket: item.bucket, value: parsePrinted(item.printed) }));
     const total = parsePrinted(row.total_printed);
     if (total == null || parts.some((item) => item.value == null)) { reject("unreadable number"); continue; }

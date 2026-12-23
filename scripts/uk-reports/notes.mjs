@@ -3,6 +3,7 @@
 //   e p102 Tufan Erginbilgic | Chief Executive | 2025 s1432 b2996 o261 = 4689 | 2024 s1296 b2556 o261 = 4113
 //   n p110 Dame Anita Frew | Chair | 2025 f702 o10 = 712 | 2024 f572 o7 = 579
 // s salary, b bonus, l long-term, o pension, benefits and other, f non-executive fees.
+// x1 after the page sets the unit for that line, for a table printed in whole pounds.
 // A year can end with a note in brackets, such as (Joined 1 May 2025).
 const buckets = { s: "salary", b: "bonus", l: "ltip", o: "pension_benefits_other", f: "ned_fees" };
 const printed = (value) => {
@@ -26,9 +27,9 @@ export function parseNotes(text) {
       companies.set(head[1], current);
       continue;
     }
-    const person = line.match(/^([en]) p(\d+) (.+)$/);
+    const person = line.match(/^([en]) p(\d+)(?: x(\d+))? (.+)$/);
     if (!person || !current) fail("not understood");
-    const [name, role, ...years] = person[3].split("|").map((part) => part.trim());
+    const [name, role, ...years] = person[4].split("|").map((part) => part.trim());
     for (const entry of years) {
       const parts = entry.match(/^(\d{4}) (.+?) = (-?[\d.]+)(?: \((.+)\))?$/);
       if (!parts) fail(`year not understood: ${entry}`);
@@ -36,7 +37,7 @@ export function parseNotes(text) {
         if (!buckets[item[0]] || !/^.-?\d+(\.\d+)?$/.test(item)) fail(`part not understood: ${item}`);
         return { label: item[0], printed: printed(item.slice(1)), bucket: buckets[item[0]] };
       });
-      current.rows.push({ name, role, type: person[1] === "e" ? "executive" : "non-executive", year: Number(parts[1]), page: Number(person[2]), unit,
+      current.rows.push({ name, role, type: person[1] === "e" ? "executive" : "non-executive", year: Number(parts[1]), page: Number(person[2]), unit: Number(person[3] || unit),
         components, total_printed: printed(parts[3]), part_year_note: parts[4] || null });
     }
   }

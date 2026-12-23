@@ -15,6 +15,13 @@ test("accepts a pay row only when it is on the cited page and adds up", () => {
   assert.match(verifyExtraction(row("1,250", "250", "Bob Jones"), pages).problems[0], /name/);
 });
 
+test("reads past a footnote mark only when the parts add up exactly", () => {
+  const marked = ["Audited Salary Bonus Total\nAnn Smith 1,000 2503 1,250"];
+  assert.equal(verifyExtraction(row("1,250"), marked).accepted[0].bonus, 250000);
+  assert.match(verifyExtraction(row("1,251"), ["Ann Smith 1,000 2503 1,251"]).problems[0], /not on page/);
+  assert.match(verifyExtraction(row("250", "250", "Lord Parker"), ["Bob Jones 1,000 250"]).problems[0], /name/);
+});
+
 test("keeps only what both readings agree on", () => {
   const { accepted } = verifyExtraction(row("1,250"), pages);
   assert.equal(agreeReadings(accepted, accepted).accepted.length, 1);
