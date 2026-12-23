@@ -1,6 +1,8 @@
 const money = String.raw`\(?-?[£$€]?\d[\d,]*(?:\.\d+)?\)?`;
 const flat = (value) => String(value).replace(/\s+/g, " ");
-const nameKey = (value) => String(value).normalize("NFKD").replace(/[^\p{L} -]/gu, "").toLowerCase().trim().split(/\s+/).at(-1);
+const words = (value) => String(value).normalize("NFKD").replace(/\p{M}/gu, "").replace(/[^\p{L}]+/gu, " ").toLowerCase().trim().split(" ");
+const titles = new Set(["sir", "dame", "lord", "lady", "baroness", "dr", "professor", "the", "rt", "hon", "obe", "cbe", "mbe", "of"]);
+const surnames = (name) => words(name).filter((word) => !titles.has(word)).slice(1);
 
 export function parsePrinted(value) {
   const text = String(value ?? "").replace(/[£$€,\s]/g, "").replace(/(?<=\d)[a-z]?p$/i, "");
@@ -24,7 +26,8 @@ export function candidatePages(pages) {
 
 function printedOnPage(printed, page) {
   const digits = String(printed).replace(/[£$€\s()-]/g, "");
-  if (!/\d/.test(digits)) return true;
+  // Codex writes "0" for a dash, so a zero can't be looked up. The total check still catches a wrong one.
+  if (!/[1-9]/.test(digits)) return true;
   const escaped = digits.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return new RegExp(`(?<![\\d.,])${escaped}(?![\\d]|[.,]\\d)`).test(page);
 }
@@ -39,8 +42,9 @@ export function verifyExtraction(result, pages) {
     const page = pages[row.page - 1];
     if (!page) { reject("page does not exist"); continue; }
     if (![1, 1000, 1000000].includes(unit)) { reject("unknown unit"); continue; }
-    const nearby = flat([pages[row.page - 2], page, pages[row.page]].join(" ")).normalize("NFKD").toLowerCase();
-    if (!nearby.includes(nameKey(row.name))) { reject("name is not on the page"); continue; }
+    const nearby = flat([pages[row.page - 2], page, pages[row.page]].join(" "));
+    const nearbyWords = new Set(words(nearby));
+    if (!surnames(row.name).some((word) => nearbyWords.has(word))) { reject("name is not on the page"); continue; }
     const missing = [...row.components.map((item) => item.printed), row.total_printed].filter((value) => !printedOnPage(value, page));
     if (missing.length) { reject(`not on page ${row.page}: ${missing.join(", ")}`); continue; }
     const parts = row.components.map((item) => ({ bucket: item.bucket, value: parsePrinted(item.printed) }));
@@ -59,5 +63,25 @@ export function verifyExtraction(result, pages) {
       salary: bucket("salary"), bonus: bucket("bonus"), ltip: bucket("ltip"), pensionBenefits: bucket("pension_benefits_other"),
       fees: bucket("ned_fees"), total: Math.round(total * unit) });
   }
+  return { accepted, problems };
+}
+
+const personKey = (row) => `${surnames(row.name).at(-1) || row.name}|${words(row.name).filter((word) => !titles.has(word))[0][0]}|${row.year}`;
+const figures = ["type", "salary", "bonus", "ltip", "pensionBenefits", "fees", "total"];
+
+// Two separate readings of the same report. Only rows where both agree are kept.
+export function agreeReadings(first, second) {
+  const other = new Map(second.map((row) => [personKey(row), row]));
+  const accepted = [];
+  const problems = [];
+  for (const row of first) {
+    const match = other.get(personKey(row));
+    other.delete(personKey(row));
+    if (!match) { problems.push(`${row.name} ${row.year}: only in the first reading`); continue; }
+    const differs = figures.filter((field) => (row[field] || 0) !== (match[field] || 0));
+    if (differs.length) problems.push(`${row.name} ${row.year}: readings differ on ${differs.map((field) => `${field} ${row[field]} / ${match[field]}`).join(", ")}`);
+    else accepted.push(row);
+  }
+  for (const row of other.values()) problems.push(`${row.name} ${row.year}: only in the second reading`);
   return { accepted, problems };
 }

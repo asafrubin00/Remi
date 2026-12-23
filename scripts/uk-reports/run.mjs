@@ -2,7 +2,7 @@ import { execFile, spawn } from "node:child_process";
 import { mkdir, readFile, writeFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
-import { candidatePages, verifyExtraction } from "./verify.mjs";
+import { agreeReadings, candidatePages, verifyExtraction } from "./verify.mjs";
 
 const run = promisify(execFile);
 const here = path.dirname(new URL(import.meta.url).pathname);
@@ -11,6 +11,7 @@ const work = process.env.UK_REPORTS_DIR || "/tmp/remi-uk-reports";
 const codex = process.env.CODEX_BIN || "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex";
 const model = process.env.CODEX_MODEL || "gpt-6.1-sol";
 const parallel = Number(process.env.PARALLEL || 5);
+const reading = process.env.READING === "2" ? "extract-2" : "extract";
 const force = process.env.FORCE === "1";
 const today = new Date().toISOString().slice(0, 10);
 
@@ -22,7 +23,7 @@ const exists = (name) => stat(name).then((info) => info.size > 0, () => false);
 const readJson = (name) => readFile(name, "utf8").then(JSON.parse, () => null);
 const log = (...parts) => console.log(new Date().toISOString().slice(11, 19), ...parts);
 
-for (const name of ["find", "pdf", "text", "extract", "logs"]) await mkdir(file(name), { recursive: true });
+for (const name of ["find", "pdf", "text", "extract", "extract-2", "votes", "logs"]) await mkdir(file(name), { recursive: true });
 
 async function pool(items, task) {
   let cursor = 0;
@@ -105,18 +106,44 @@ const stages = {
   async extract() {
     const template = await readFile(path.join(here, "extract.md"), "utf8");
     await pool(companies, async (item) => {
-      const out = file("extract", `${item.id}.json`);
+      const out = file(reading, `${item.id}.json`);
       if (!force && (await exists(out))) return;
       if (!(await exists(file("text", `${item.id}.txt`)))) return;
       const pages = (await readFile(file("text", `${item.id}.txt`), "utf8")).split("\f");
       const folder = file("pages", item.id);
       await mkdir(folder, { recursive: true });
       await Promise.all(pages.map((text, index) => writeFile(path.join(folder, `${index + 1}.txt`), text)));
-      const result = await askCodex({ name: `extract-${item.id}`, schema: "extract.schema.json", cwd: folder, web: false,
+      const result = await askCodex({ name: `${reading}-${item.id}`, schema: "extract.schema.json", cwd: folder, web: false,
         prompt: template.replaceAll("{{COMPANY}}", item.company).replace("{{PAGES}}", candidatePages(pages).join(", ")) });
       await writeFile(out, JSON.stringify(result, null, 2));
       const check = verifyExtraction(result, pages);
       log("read", item.id, `accepted ${check.accepted.length}, problems ${check.problems.length}`);
+    });
+  },
+
+  // Looks for the vote percentage in the AGM announcement itself.
+  async votes() {
+    await pool(companies, async ({ id }) => {
+      const found = await readJson(file("find", `${id}.json`));
+      if (found?.say_on_pay_pct == null || !/^https:\/\//.test(found.vote_url || "")) return;
+      const page = file("votes", `${id}.raw`);
+      let confirmed = false;
+      let reason = "percentage not on the page";
+      try {
+        await run("curl", ["-sSL", "--fail", "--proto", "=https", "--proto-redir", "=https", "--compressed", "--max-time", "90", "--max-filesize", "50000000",
+          "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15", "-o", page, "--", found.vote_url]);
+        let text = await readFile(page, "utf8");
+        if (text.slice(0, 1024).includes("%PDF")) {
+          await run("pdftotext", ["-layout", page, `${page}.txt`]);
+          text = await readFile(`${page}.txt`, "utf8");
+        }
+        text = text.replace(/<[^>]+>|&nbsp;/g, " ").replace(/\s+/g, " ");
+        const digits = String(found.say_on_pay_pct).replace(".", "\\.");
+        const near = new RegExp(`remuneration.{0,400}?(?<![\\d.])${digits}0*(?!\\d)`, "i");
+        confirmed = near.test(text);
+      } catch (error) { reason = error.message.split("\n").at(-2)?.slice(0, 160) || "could not open the page"; }
+      await writeFile(file("votes", `${id}.json`), JSON.stringify({ confirmed, reason: confirmed ? null : reason }));
+      log(confirmed ? "vote confirmed" : "vote NOT confirmed", id, found.say_on_pay_pct, confirmed ? "" : reason);
     });
   },
 
@@ -127,9 +154,15 @@ const stages = {
       const found = await readJson(file("find", `${id}.json`));
       if (!result) { report[id] = { status: "no extraction", note: found?.note || null }; continue; }
       const pages = (await readFile(file("text", `${id}.txt`), "utf8")).split("\f");
+      const again = await readJson(file("extract-2", `${id}.json`));
+      const one = verifyExtraction(result, pages);
+      const two = again && verifyExtraction(again, pages);
+      const both = two ? agreeReadings(one.accepted, two.accepted) : { accepted: [], problems: ["no second reading yet"] };
+      const vote = await readJson(file("votes", `${id}.json`));
       const url = await readFile(file("text", `${id}.url`), "utf8");
-      report[id] = { sourceUrl: url, reportYearEnd: result.year_end, currency: result.currency, payRatio: result.pay_ratio,
-        vote: found && { pct: found.say_on_pay_pct, url: found.vote_url, agm: found.agm_date }, notes: result.notes, ...verifyExtraction(result, pages) };
+      report[id] = { sourceUrl: url, reportYearEnd: result.year_end, currency: result.currency, payRatio: again?.pay_ratio?.median === result.pay_ratio?.median ? result.pay_ratio : null,
+        vote: vote?.confirmed ? { pct: found.say_on_pay_pct, url: found.vote_url, agm: found.agm_date } : null,
+        notes: [result.notes, again?.notes], accepted: both.accepted, problems: [...one.problems, ...(two?.problems || []).map((text) => `(2nd) ${text}`), ...both.problems] };
     }
     await writeFile(file("verified.json"), JSON.stringify(report, null, 1));
     const rows = Object.entries(report);
@@ -138,6 +171,6 @@ const stages = {
   }
 };
 
-if (!stages[stage]) throw new Error("Use find, fetch, extract or verify");
+if (!stages[stage]) throw new Error("Use find, fetch, extract, votes or verify");
 await stages[stage]();
 log("DONE", stage);
