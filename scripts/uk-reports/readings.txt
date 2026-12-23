@@ -58,7 +58,7 @@ n p125 Vivek Ahuja | Non-Executive Director | 2025 f130 o1 = 131 | 2024 f23 = 23
 n p125 Katie Bickerstaffe | Non-Executive Director | 2025 f91 o1 = 92 | 2024 f23 = 23 (Joined the board 1 October 2024)
 @airtel-africa 2026-03-31 USD 1000
 e p148 Sunil Taldar | Chief Executive Officer | 2026 s823 o187 o54 b1085 = 2150 | 2025 s570 o133 o33 b686 = 1422
-e p148 Kamal Dua | Chief Financial Officer | 2026 s237 o134 o14 b249 l62 = 695
+e p148 Kamal Dua | Chief Financial Officer | 2026 s237 o134 o14 b249 o62 = 695
 e p148 Jaideep Paul | Former Chief Financial Officer | 2026 s185 o55 o11 b227 l2032 o208 = 2718 | 2025 s670 o191 o43 b758 l666 = 2328
 n p151 Sunil Bharti Mittal | Chair | 2026 f462 = 462 | 2025 f462 = 462
 n p151 Awuneba Ajumogobia | Non-Executive Director | 2026 f125 = 125 | 2025 f125 = 125
@@ -68,9 +68,9 @@ n p151 Shravin Bharti Mittal | Non-Executive Director | 2026 f106 = 106 | 2025 f
 n p151 Annika Poutiainen | Non-Executive Director | 2026 f125 = 125 | 2025 f125 = 125
 n p151 Ravi Rajagopal | Non-Executive Director | 2026 f139 = 139 | 2025 f139 = 139
 n p151 Tsega Gebreyes | Non-Executive Director | 2026 f141 = 141 | 2025 f139 = 139
-n p151 Paul Arkwright | Non-Executive Director | 2026 f119 = 119 | 2025 f106 = 106
+n p151 Paul Arkwright | Non-Executive Director | 2026 f119 = 119 | 2025 f106 = 106 (Joined the board 9 May 2024)
 n p151 Gopal Vittal | Non-Executive Director | 2026 f106 = 106 | 2025 f46 = 46 (Joined the board 28 October 2024)
-n p151 Cynthia Gordon | Non-Executive Director | 2026 f122 = 122
+n p151 Cynthia Gordon | Non-Executive Director | 2026 f122 = 122 (Joined the board in April 2025)
 @anglo-american-plc 2025-12-31 GBP 1000 ratio 49 p258
 e p240 Duncan Wanblad | Chief Executive | 2025 s1386 o216 b2095 l1000 o349 o5 = 5051 | 2024 s1352 o206 b1878 l622 o328 o5 = 4391
 e p240 John Heasley | Finance Director | 2025 s830 o47 b1255 o121 o5 o-24 = 2234 | 2024 s810 o88 b1139 o107 o525 o-24 = 2645
