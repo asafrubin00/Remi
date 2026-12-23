@@ -9,6 +9,8 @@ const verified = JSON.parse(await readFile(`${work}/verified.json`, "utf8"));
 const checkedAt = new Date().toISOString();
 const shortKey = (name) => { const parts = normalizeDirectorNameKey(name).split(" "); return `${parts.at(-1)}|${parts[0][0]}`; };
 const near = (a, b) => Math.abs((a || 0) - (b || 0)) <= Math.max(1000, Math.abs(b || 0) * 0.02);
+// In the report, but without a figure we could read or publish.
+const unread = { diploma: ["David Lowden"], "bt-group": ["Raphael Kübler", "Sunil Bharti Mittal", "Gopal Vittal"] };
 const corrections = [];
 const reports = {};
 
@@ -46,7 +48,8 @@ for (const [id, item] of Object.entries(verified)) {
     person.years[year] = figures;
     people.set(key, person);
   }
-  reports[id] = { yearEnd: item.reportYearEnd, currency: item.currency, sourceUrl: item.sourceUrl, checkedAt, vote: item.vote, people: [...people.values()] };
+  reports[id] = { yearEnd: item.reportYearEnd, currency: item.currency, sourceUrl: item.sourceUrl, checkedAt, vote: item.vote,
+    gaps: [...(unread[id] || []), ...new Set((item.problems || []).map((text) => text.match(/^(?:\(2nd\) )?(.+?) \d{4}:/)?.[1]).filter(Boolean))], people: [...people.values()] };
 }
 
 await writeFile(new URL("../../src/data/annualReports.generated.js", import.meta.url),

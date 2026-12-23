@@ -137,7 +137,7 @@ function Profile({ company, record, onYear }) {
       <footer className="research-profile-source">
         <div><span>{provenance}</span>{record.lastUpdated ? <span>Record updated {formatVintageDate(record.lastUpdated)}</span> : null}</div>
         {record.sourceUrl ? <a href={record.sourceUrl} target="_blank" rel="noreferrer"><FileText size={15} />{filing}<ArrowUpRight size={13} /></a> : null}
-        {company.refresh?.outcome === "unavailable" ? <p>Latest check unavailable · showing the last published record.</p> : null}
+        {company.refresh?.outcome === "unavailable" && record?.source !== "annual-report" ? <p>Latest check unavailable · showing the last published record.</p> : null}
       </footer>
     </>
   );

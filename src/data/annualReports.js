@@ -32,6 +32,17 @@ export function applyAnnualReport(company, report = annualReports[company?.id]) 
     });
   }
 
+  // The report lists everyone who served in its year, so someone missing from it has left.
+  // report.gaps names people who are in the report but whose figures couldn't be read.
+  const reportYear = Number(report.yearEnd.slice(0, 4));
+  const listed = new Set(report.people.filter((person) => person.years[reportYear]).map((person) => person.type));
+  const gaps = new Set((report.gaps || []).map(normalizeDirectorNameKey));
+  for (const [key, person] of people) {
+    const latest = Math.max(...Object.keys(person.years || {}).map(Number));
+    if (!listed.has(person.type) || latest >= reportYear || gaps.has(normalizeDirectorNameKey(person.name)) || /^(?:former|ex-)/i.test(person.role || "")) continue;
+    people.set(key, { ...person, role: person.role ? `Former ${person.role}` : "Former director" });
+  }
+
   return {
     ...company,
     currency: report.currency,

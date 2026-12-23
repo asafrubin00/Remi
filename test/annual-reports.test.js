@@ -59,3 +59,15 @@ test("starts a Codex job only inside the hours and under the cap", () => {
   assert.match(reasonToStop({ ...base, after: new Date("2026-12-23T23:06:00Z") }), /no usage record/);
   assert.match(reasonToStop({ ...base, cap: NaN }), /must be set/);
 });
+
+test("marks people the latest report no longer lists as former", () => {
+  const person = (name, year, role = "Chief Financial Officer") => ({ name, role, type: "executive", years: { [year]: { year, total: 5, page: 1 } } });
+  const report = { yearEnd: "2025-12-31", currency: "GBP", sourceUrl: "https://example.org/r.pdf", gaps: ["Cara Gap"], people: [person("Ann Smith", 2025)] };
+  const old = (name, type = "executive", role = "Chief Financial Officer") => ({ name, type, role, years: { 2024: {} } });
+  const { directors } = applyAnnualReport({ id: "x", directors: [old("Bob Jones"), old("Cara Gap"), old("Dan Lee", "non-executive", "Chair")] }, report);
+  const role = (name) => directors.find((item) => item.name === name).role;
+  assert.equal(role("Ann Smith"), "Chief Financial Officer");
+  assert.equal(role("Bob Jones"), "Former Chief Financial Officer");
+  assert.equal(role("Cara Gap"), "Chief Financial Officer");
+  assert.equal(role("Dan Lee"), "Chair");
+});
