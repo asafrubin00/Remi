@@ -12,6 +12,8 @@ const near = (a, b) => Math.abs((a || 0) - (b || 0)) <= Math.max(1000, Math.abs(
 // In the report, but without a figure we could read or publish.
 const unread = { gsk: ["Elizabeth Anderson", "Charles Bancroft", "Hal Barron", "Anne Beal", "Hal Dietz", "Jeannie Lee", "Vishal Sikka"], // paid in dollars, the rest in pounds
   diploma: ["David Lowden"], "bt-group": ["Raphael Kübler", "Sunil Bharti Mittal", "Gopal Vittal"] };
+// Full names where the pay table prints a short one.
+const fullNames = { "endeavour-mining": { Venkat: "Srinivasan Venkatakrishnan" } };
 const corrections = [];
 const reports = {};
 
@@ -26,6 +28,8 @@ for (const [id, item] of Object.entries(verified)) {
   const people = new Map();
   for (const row of item.accepted) {
     if (!row.total && row.year !== reportYear) continue; // not on the board that year
+    if (row.total < 0) continue; // money clawed back from someone who has left, not pay
+    row.name = fullNames[id]?.[row.name] || row.name;
     const known = manual.filter((person) => person.type === row.type && shortKey(person.name) === shortKey(row.name));
     const name = known.length === 1 ? known[0].name : row.name;
     const key = `${row.type}:${normalizeDirectorNameKey(name)}`;
