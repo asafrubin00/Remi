@@ -10,7 +10,8 @@ const checkedAt = new Date().toISOString();
 const shortKey = (name) => { const parts = normalizeDirectorNameKey(name).split(" "); return `${parts.at(-1)}|${parts[0][0]}`; };
 const near = (a, b) => Math.abs((a || 0) - (b || 0)) <= Math.max(1000, Math.abs(b || 0) * 0.02);
 // In the report, but without a figure we could read or publish.
-const unread = { diploma: ["David Lowden"], "bt-group": ["Raphael Kübler", "Sunil Bharti Mittal", "Gopal Vittal"] };
+const unread = { gsk: ["Elizabeth Anderson", "Charles Bancroft", "Hal Barron", "Anne Beal", "Hal Dietz", "Jeannie Lee", "Vishal Sikka"], // paid in dollars, the rest in pounds
+  diploma: ["David Lowden"], "bt-group": ["Raphael Kübler", "Sunil Bharti Mittal", "Gopal Vittal"] };
 const corrections = [];
 const reports = {};
 

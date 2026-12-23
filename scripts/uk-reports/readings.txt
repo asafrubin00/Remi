@@ -400,3 +400,5 @@ n p108 x1 George Lewis | Non-Executive Director | 2025 f254750 o24962 = 279712 |
 n p108 x1 Ric Lewis | Non-Executive Director | 2025 f97625 o217 = 97842 | 2024 f98729 = 98729
 n p108 x1 Tushar Morzaria | Non-Executive Director | 2025 f164750 o294 = 165044 | 2024 f157813 o430 = 158243
 n p108 x1 Laura Wade-Gery | Non-Executive Director | 2025 f229125 o2376 = 231501 | 2024 f188051 o2333 = 190384
+e p98 Jeff Davies | Former Group Chief Financial Officer | 2025 s736 o24 o74 b0 l0 = 834 (Board service ended 10 December 2025) | 2024 s684 o24 o68 b583 l0 = 1359
+e p98 Andrew Kail | Group Chief Financial Officer | 2025 s67 o7 o7 b79 l0 = 160 (Joined 1 December 2025)
