@@ -1,0 +1,3 @@
+{"type":"object","additionalProperties":false,"required":["companies"],"properties":{"companies":{"type":"array","items":{"type":"object","additionalProperties":false,
+"required":["id","year_end","report_title","report_url","alternative_urls","agm_date","say_on_pay_pct","vote_url","note"],
+"properties":{"id":{"type":"string"},"year_end":{"type":["string","null"],"description":"Financial year end of the report, YYYY-MM-DD"},"report_title":{"type":["string","null"]},"report_url":{"type":["string","null"]},"alternative_urls":{"type":"array","items":{"type":"string"}},"agm_date":{"type":["string","null"]},"say_on_pay_pct":{"type":["number","null"]},"vote_url":{"type":["string","null"]},"note":{"type":["string","null"]}}}}}}
