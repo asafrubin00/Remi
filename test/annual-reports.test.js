@@ -80,3 +80,11 @@ test("adds typed rows to an existing reading without duplicating people", () => 
   assert.deepEqual(addToReading(once, typed).rows.map((row) => row.name), ["Bob Jones", "Ann Smith"]);
   assert.equal(once.pay_ratio.median, 9);
 });
+
+test("keeps a bank's fixed share allowance out of base salary", () => {
+  const reading = row("2,250");
+  reading.rows[0].components.push({ label: "Fixed share allowance", printed: "1,000", bucket: "salary" });
+  const { accepted } = verifyExtraction(reading, ["Audited Salary Bonus Total\nAnn Smith 1,000 1,000 250 2,250"]);
+  assert.equal(accepted[0].salary, 1000000);
+  assert.equal(accepted[0].pensionBenefits, 1000000);
+});

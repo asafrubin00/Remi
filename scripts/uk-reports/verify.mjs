@@ -41,6 +41,9 @@ function printedOnPage(printed, page, footnote = "") {
   return new RegExp(`(?<![\\d.,])${escaped}${footnote}(?![\\d]|[.,]\\d)`).test(page);
 }
 
+// Banks pay part of fixed pay in shares, on top of base salary.
+const fixedAllowance = /fixed (?:pay|share) (?:allowance|award)/i;
+
 export function verifyExtraction(result, pages) {
   const accepted = [];
   const problems = [];
@@ -62,7 +65,7 @@ export function verifyExtraction(result, pages) {
     const exact = Math.abs(values.reduce((sum, value) => sum + value, 0) - parsePrinted(row.total_printed)) < 0.001;
     const absent = missing.filter((value) => !(exact && value !== row.total_printed && printedOnPage(value, page, "[1-9]")));
     if (absent.length) { reject(`not on page ${row.page}: ${absent.join(", ")}`); continue; }
-    const parts = row.components.map((item) => ({ bucket: item.bucket, value: parsePrinted(item.printed) }));
+    const parts = row.components.map((item) => ({ bucket: item.bucket === "salary" && fixedAllowance.test(item.label) ? "pension_benefits_other" : item.bucket, value: parsePrinted(item.printed) }));
     const total = parsePrinted(row.total_printed);
     if (total == null || parts.some((item) => item.value == null)) { reject("unreadable number"); continue; }
     if (!row.components.length) { reject("no components"); continue; }
