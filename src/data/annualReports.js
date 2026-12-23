@@ -2,7 +2,7 @@ import { annualReports } from "./annualReports.generated.js";
 import { normalizeDirectorNameKey } from "./governanceData.js";
 
 // Adds the figures read from the latest annual report (scripts/uk-reports) to a company.
-// A sourced manual figure for the same year stays, unless the report shows it was wrong.
+// A sourced manual figure for the same year stays, unless the report gives a different one.
 export function applyAnnualReport(company, report = annualReports[company?.id]) {
   if (!report) return company;
   const people = new Map(company.directors.map((person) => [personKey(person), person]));

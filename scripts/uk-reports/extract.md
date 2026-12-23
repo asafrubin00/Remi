@@ -1,3 +1,5 @@
+This is one small step of a larger job that keeps its own record. Don't use Notion or any other connector, and don't write a work log.
+
 Below are pages from the latest annual report of {{COMPANY}}, as text. Read the audited directors' pay tables and copy the figures out. Everything you need is in this message, so don't run any commands. If a table isn't there, say so in notes.
 
 Read the "single total figure of remuneration" table for executive directors, and the fees table for the chair and non-executive directors. Take BOTH years they show (the report year and the year before). Columns can shift in extracted text, so check that each number belongs to the right person, year and heading, and that the parts add up to the printed total.

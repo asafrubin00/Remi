@@ -22,6 +22,7 @@ for (const [id, item] of Object.entries(verified)) {
   const reportYear = Number(item.reportYearEnd.slice(0, 4));
   const people = new Map();
   for (const row of item.accepted) {
+    if (!row.total && row.year !== reportYear) continue; // not on the board that year
     const known = manual.filter((person) => person.type === row.type && shortKey(person.name) === shortKey(row.name));
     const name = known.length === 1 ? known[0].name : row.name;
     const key = `${row.type}:${normalizeDirectorNameKey(name)}`;
@@ -35,9 +36,10 @@ for (const [id, item] of Object.entries(verified)) {
       const oldTotal = old.totalCompensation ?? old.totalFees;
       const wrong = seedCurrency !== item.currency ||
         (row.type === "executive" ? !near(old.baseSalary, salary) || !near(old.annualBonus, bonus) : ![fees, total].some((value) => near(old.totalFees, value)));
-      if (wrong) {
+      const restated = row.type === "executive" && !near(oldTotal, total);
+      if (wrong || restated) {
         figures.corrects = true;
-        corrections.push({ id, name, year, was: row.type === "executive" ? { currency: seedCurrency, salary: old.baseSalary, bonus: old.annualBonus, total: oldTotal } : { currency: seedCurrency, fees: old.totalFees, total: oldTotal },
+        corrections.push({ id, name, year, kind: wrong ? "wrong" : "long-term pay or total updated", was: row.type === "executive" ? { currency: seedCurrency, salary: old.baseSalary, bonus: old.annualBonus, total: oldTotal } : { currency: seedCurrency, fees: old.totalFees, total: oldTotal },
           now: row.type === "executive" ? { currency: item.currency, salary, bonus, total } : { currency: item.currency, fees, total }, page });
       }
     }
@@ -50,5 +52,5 @@ for (const [id, item] of Object.entries(verified)) {
 await writeFile(new URL("../../src/data/annualReports.generated.js", import.meta.url),
   `// Made by scripts/uk-reports/publish.mjs. Do not edit by hand.\nexport const annualReports = ${JSON.stringify(reports, null, 1)};\n`);
 await writeFile(`${work}/corrections.json`, JSON.stringify(corrections, null, 1));
-console.log(`${Object.keys(reports).length} companies published, ${corrections.length} older figures corrected`);
-for (const item of corrections) console.log(`${item.id} ${item.name} ${item.year}: ${JSON.stringify(item.was)} -> ${JSON.stringify(item.now)}`);
+console.log(`${Object.keys(reports).length} companies published, ${corrections.length} older figures replaced`);
+for (const item of corrections) console.log(`${item.id} ${item.name} ${item.year} [${item.kind}]: ${JSON.stringify(item.was)} -> ${JSON.stringify(item.now)}`);

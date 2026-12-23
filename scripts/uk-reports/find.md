@@ -1,3 +1,5 @@
+This is one small step of a larger job that keeps its own record. Don't use Notion or any other connector, and don't write a work log.
+
 Today is {{TODAY}}. For each FTSE 100 company below, use web search to find two things.
 
 1. Its LATEST published annual report (the full annual report PDF, or failing that the separate directors' remuneration report PDF for the same year). Work out the company's financial year end first, then check whether a newer report has come out by today: reports normally appear 2 to 4 months after the year end. A company with a December year end should have its 2025 report; March, January or June year ends should have a 2026 report; a September year end may already have a September 2026 report. Results announcements, interim reports, sustainability reports, notices of meeting and summaries do not count.

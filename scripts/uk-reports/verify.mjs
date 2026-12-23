@@ -74,8 +74,8 @@ export function verifyExtraction(result, pages) {
   return { accepted, problems };
 }
 
-const personKey = (row) => `${surnames(row.name).at(-1) || row.name}|${words(row.name).filter((word) => !titles.has(word))[0][0]}|${row.year}`;
-const figures = ["type", "salary", "bonus", "ltip", "pensionBenefits", "fees", "total"];
+const personKey = (row) => `${surnames(row.name).at(-1) || row.name}|${words(row.name).filter((word) => !titles.has(word))[0][0]}|${row.type}|${row.year}`;
+const figures = ["salary", "bonus", "ltip", "pensionBenefits", "fees", "total"];
 
 // Two separate readings of the same report. Only rows where both agree are kept.
 export function agreeReadings(first, second) {
