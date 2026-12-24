@@ -968,8 +968,8 @@ export const manualVerifiedFtse = {
       }
     ]
   },
-  "dcc-plc": {
-    id: "dcc-plc",
+  "dcc-energy": {
+    id: "dcc-energy",
     company: "DCC plc",
     index: "FTSE100",
     sector: "Support Services",
@@ -2298,8 +2298,8 @@ export const manualVerifiedFtse = {
     ],
     manualNote: "The audited 2024 table includes 2020 MESP crystallisation values in LTIP; Melrose also disclosed an excluding-MESP median CEO pay ratio of 47:1."
   },
-  "national-grid-plc": {
-    id: "national-grid-plc",
+  "national-grid": {
+    id: "national-grid",
     company: "National Grid plc",
     index: "FTSE100",
     sector: "Utilities",
@@ -2754,8 +2754,8 @@ export const manualVerifiedFtse = {
     ],
     manualNote: "Annual bonus combines cash STIP and deferred-share STIP; LTIP combines face value and share price appreciation columns. Chair fees use the disclosed 2024 annual Chair fee."
   },
-  "rolls-royce-holdings": {
-    id: "rolls-royce-holdings",
+  "rolls-royce": {
+    id: "rolls-royce",
     company: "Rolls-Royce Holdings plc",
     index: "FTSE100",
     sector: "Aerospace & Defence",
@@ -3015,8 +3015,8 @@ export const manualVerifiedFtse = {
       }
     ]
   },
-  "shell-plc": {
-    id: "shell-plc",
+  "shell": {
+    id: "shell",
     company: "Shell plc",
     index: "FTSE100",
     sector: "Oil & Gas",
@@ -3610,8 +3610,8 @@ export const manualVerifiedFtse = {
     ],
     manualNote: "Updated the earlier Vodafone seed to the audited 2024 single figure table."
   },
-  "weir-group": {
-    id: "weir-group",
+  "weir": {
+    id: "weir",
     company: "The Weir Group PLC",
     index: "FTSE100",
     sector: "Industrial Engineering",
@@ -3765,6 +3765,7 @@ export function buildVerifiedFtseRecord(seed) {
     lastUpdated,
     years: {
       [year]: {
+        currency,
         baseSalary: director.baseSalary,
         annualBonus: director.annualBonus,
         ltip: director.ltip,
@@ -3794,6 +3795,7 @@ export function buildVerifiedFtseRecord(seed) {
       lastUpdated,
       years: {
         [year]: {
+          currency,
           baseSalary: null,
           annualBonus: null,
           ltip: null,

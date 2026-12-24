@@ -5,7 +5,7 @@ export const ftse100Constituents = [
     "company": "3i",
     "ticker": "III",
     "index": "FTSE100",
-    "sector": "GB00B1YW4409",
+    "sector": "Investment Banking and Brokerage Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -14,7 +14,7 @@ export const ftse100Constituents = [
     "company": "Aberdeen Group",
     "ticker": "ABDN",
     "index": "FTSE100",
-    "sector": "GB00BF8Q6K64",
+    "sector": "Investment Banking and Brokerage Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -23,7 +23,7 @@ export const ftse100Constituents = [
     "company": "Admiral Group",
     "ticker": "ADM",
     "index": "FTSE100",
-    "sector": "GB00B02J6398",
+    "sector": "Non-life Insurance",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -32,7 +32,16 @@ export const ftse100Constituents = [
     "company": "Airtel Africa",
     "ticker": "AAF",
     "index": "FTSE100",
-    "sector": "GB00BKDRYJ47",
+    "sector": "Telecommunications Service Providers",
+    "currency": "GBP",
+    "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
+  },
+  {
+    "id": "airtel-mobile-commerce",
+    "company": "Airtel Mobile Commerce",
+    "ticker": "AMC",
+    "index": "FTSE100",
+    "sector": "Investment Banking and Brokerage Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -41,7 +50,7 @@ export const ftse100Constituents = [
     "company": "Alliance Witan",
     "ticker": "ALW",
     "index": "FTSE100",
-    "sector": "GB00B11V7W98",
+    "sector": "Closed End Investments",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -50,7 +59,7 @@ export const ftse100Constituents = [
     "company": "Anglo American plc",
     "ticker": "AAL",
     "index": "FTSE100",
-    "sector": "GB00BTK05J60",
+    "sector": "Industrial Metals and Mining",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -59,7 +68,7 @@ export const ftse100Constituents = [
     "company": "Antofagasta plc",
     "ticker": "ANTO",
     "index": "FTSE100",
-    "sector": "GB0000456144",
+    "sector": "Industrial Metals and Mining",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -68,7 +77,7 @@ export const ftse100Constituents = [
     "company": "Associated British Foods",
     "ticker": "ABF",
     "index": "FTSE100",
-    "sector": "GB0006731235",
+    "sector": "Food Producers",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -77,7 +86,7 @@ export const ftse100Constituents = [
     "company": "AstraZeneca",
     "ticker": "AZN",
     "index": "FTSE100",
-    "sector": "GB0009895292",
+    "sector": "Pharmaceuticals, Biotechnology and Marijuana Producers",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -86,7 +95,7 @@ export const ftse100Constituents = [
     "company": "Autotrader Group",
     "ticker": "AUTO",
     "index": "FTSE100",
-    "sector": "GB00BVYVFW23",
+    "sector": "Software and Computer Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -95,7 +104,7 @@ export const ftse100Constituents = [
     "company": "Aviva",
     "ticker": "AV",
     "index": "FTSE100",
-    "sector": "GB00BPQY8M80",
+    "sector": "Life Insurance",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -104,7 +113,7 @@ export const ftse100Constituents = [
     "company": "Babcock International",
     "ticker": "BAB",
     "index": "FTSE100",
-    "sector": "GB0009697037",
+    "sector": "Aerospace and Defense",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -113,7 +122,7 @@ export const ftse100Constituents = [
     "company": "BAE Systems",
     "ticker": "BA",
     "index": "FTSE100",
-    "sector": "GB0002634946",
+    "sector": "Aerospace and Defense",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -122,7 +131,7 @@ export const ftse100Constituents = [
     "company": "Balfour Beatty",
     "ticker": "BBY",
     "index": "FTSE100",
-    "sector": "GB0000961622",
+    "sector": "Construction and Materials",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -131,7 +140,7 @@ export const ftse100Constituents = [
     "company": "Barclays",
     "ticker": "BARC",
     "index": "FTSE100",
-    "sector": "GB0031348658",
+    "sector": "Banks",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -140,7 +149,7 @@ export const ftse100Constituents = [
     "company": "Barratt Redrow",
     "ticker": "BTRW",
     "index": "FTSE100",
-    "sector": "GB0000811801",
+    "sector": "Household Goods and Home Construction",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -149,7 +158,7 @@ export const ftse100Constituents = [
     "company": "BP",
     "ticker": "BP",
     "index": "FTSE100",
-    "sector": "GB0007980591",
+    "sector": "Non-Renewable Energy",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -158,7 +167,7 @@ export const ftse100Constituents = [
     "company": "British American Tobacco",
     "ticker": "BATS",
     "index": "FTSE100",
-    "sector": "GB0002875804",
+    "sector": "Tobacco",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -167,7 +176,7 @@ export const ftse100Constituents = [
     "company": "British Land",
     "ticker": "BLND",
     "index": "FTSE100",
-    "sector": "GB0001367019",
+    "sector": "Real Estate Investment Trusts",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -176,7 +185,7 @@ export const ftse100Constituents = [
     "company": "BT Group",
     "ticker": "BTA",
     "index": "FTSE100",
-    "sector": "GB0030913577",
+    "sector": "Telecommunications Service Providers",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -185,7 +194,7 @@ export const ftse100Constituents = [
     "company": "Bunzl",
     "ticker": "BNZL",
     "index": "FTSE100",
-    "sector": "GB00B0744B38",
+    "sector": "General Industrials",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -194,7 +203,7 @@ export const ftse100Constituents = [
     "company": "Burberry Group",
     "ticker": "BRBY",
     "index": "FTSE100",
-    "sector": "GB0031743007",
+    "sector": "Personal Goods",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -203,7 +212,7 @@ export const ftse100Constituents = [
     "company": "Centrica",
     "ticker": "CNA",
     "index": "FTSE100",
-    "sector": "GB00B033F229",
+    "sector": "Gas, Water and Multi-utilities",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -212,7 +221,7 @@ export const ftse100Constituents = [
     "company": "Coca-Cola Europacific Partners",
     "ticker": "CCEP",
     "index": "FTSE100",
-    "sector": "GB00BDCPN049",
+    "sector": "Beverages",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -221,7 +230,7 @@ export const ftse100Constituents = [
     "company": "Coca-Cola HBC",
     "ticker": "CCH",
     "index": "FTSE100",
-    "sector": "CH0198251305",
+    "sector": "Beverages",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -230,7 +239,7 @@ export const ftse100Constituents = [
     "company": "Compass Group",
     "ticker": "CPG",
     "index": "FTSE100",
-    "sector": "GB00BD6K4575",
+    "sector": "Consumer Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -239,7 +248,7 @@ export const ftse100Constituents = [
     "company": "Computacenter",
     "ticker": "CCC",
     "index": "FTSE100",
-    "sector": "GB00BV9FP302",
+    "sector": "Software and Computer Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -248,7 +257,7 @@ export const ftse100Constituents = [
     "company": "Convatec",
     "ticker": "CTEC",
     "index": "FTSE100",
-    "sector": "GB00BD3VFW73",
+    "sector": "Medical Equipment and Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -257,7 +266,7 @@ export const ftse100Constituents = [
     "company": "Croda International",
     "ticker": "CRDA",
     "index": "FTSE100",
-    "sector": "GB00BJFFLV09",
+    "sector": "Chemicals",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -266,7 +275,7 @@ export const ftse100Constituents = [
     "company": "DCC Energy",
     "ticker": "DCC",
     "index": "FTSE100",
-    "sector": "IE0002424939",
+    "sector": "Industrial Support Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -275,7 +284,7 @@ export const ftse100Constituents = [
     "company": "Diageo",
     "ticker": "DGE",
     "index": "FTSE100",
-    "sector": "GB0002374006",
+    "sector": "Beverages",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -284,7 +293,7 @@ export const ftse100Constituents = [
     "company": "Diploma",
     "ticker": "DPLM",
     "index": "FTSE100",
-    "sector": "GB0001826634",
+    "sector": "Industrial Support Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -293,7 +302,7 @@ export const ftse100Constituents = [
     "company": "EasyJet",
     "ticker": "EZJ",
     "index": "FTSE100",
-    "sector": "GB00B7KR2P84",
+    "sector": "Travel and Leisure",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -302,7 +311,7 @@ export const ftse100Constituents = [
     "company": "Endeavour Mining",
     "ticker": "EDV",
     "index": "FTSE100",
-    "sector": "GB00BL6K5J42",
+    "sector": "Precious Metals and Mining",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -311,7 +320,7 @@ export const ftse100Constituents = [
     "company": "Experian",
     "ticker": "EXPN",
     "index": "FTSE100",
-    "sector": "GB00B19NLV48",
+    "sector": "Industrial Support Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -320,7 +329,7 @@ export const ftse100Constituents = [
     "company": "F & C Investment Trust",
     "ticker": "FCIT",
     "index": "FTSE100",
-    "sector": "GB00BS88V647",
+    "sector": "Closed End Investments",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -329,7 +338,7 @@ export const ftse100Constituents = [
     "company": "Fresnillo plc",
     "ticker": "FRES",
     "index": "FTSE100",
-    "sector": "GB00B2QPKJ12",
+    "sector": "Precious Metals and Mining",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -338,7 +347,7 @@ export const ftse100Constituents = [
     "company": "Games Workshop",
     "ticker": "GAW",
     "index": "FTSE100",
-    "sector": "GB0003718474",
+    "sector": "Leisure Goods",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -347,7 +356,7 @@ export const ftse100Constituents = [
     "company": "Glencore",
     "ticker": "GLEN",
     "index": "FTSE100",
-    "sector": "JE00B4T3BW64",
+    "sector": "Industrial Metals and Mining",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -356,7 +365,7 @@ export const ftse100Constituents = [
     "company": "GSK plc",
     "ticker": "GSK",
     "index": "FTSE100",
-    "sector": "GB00BN7SWP63",
+    "sector": "Pharmaceuticals, Biotechnology and Marijuana Producers",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -365,7 +374,7 @@ export const ftse100Constituents = [
     "company": "Haleon",
     "ticker": "HLN",
     "index": "FTSE100",
-    "sector": "GB00BMX86B70",
+    "sector": "Pharmaceuticals, Biotechnology and Marijuana Producers",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -374,7 +383,7 @@ export const ftse100Constituents = [
     "company": "Halma plc",
     "ticker": "HLMA",
     "index": "FTSE100",
-    "sector": "GB0004052071",
+    "sector": "Electronic and Electrical Equipment",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -383,7 +392,7 @@ export const ftse100Constituents = [
     "company": "Hiscox",
     "ticker": "HSX",
     "index": "FTSE100",
-    "sector": "BMG4593F1389",
+    "sector": "Non-life Insurance",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -392,7 +401,7 @@ export const ftse100Constituents = [
     "company": "Howdens Joinery",
     "ticker": "HWDN",
     "index": "FTSE100",
-    "sector": "GB0005576813",
+    "sector": "Retailers",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -401,7 +410,7 @@ export const ftse100Constituents = [
     "company": "HSBC",
     "ticker": "HSBA",
     "index": "FTSE100",
-    "sector": "GB0005405286",
+    "sector": "Banks",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -410,16 +419,7 @@ export const ftse100Constituents = [
     "company": "ICG",
     "ticker": "ICG",
     "index": "FTSE100",
-    "sector": "GB00BYT1DJ19",
-    "currency": "GBP",
-    "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
-  },
-  {
-    "id": "ig-group",
-    "company": "IG Group",
-    "ticker": "IGG",
-    "index": "FTSE100",
-    "sector": "GB00B06QFB75",
+    "sector": "Investment Banking and Brokerage Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -428,7 +428,7 @@ export const ftse100Constituents = [
     "company": "IHG Hotels & Resorts",
     "ticker": "IHG",
     "index": "FTSE100",
-    "sector": "GB00BHJYC057",
+    "sector": "Travel and Leisure",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -437,7 +437,7 @@ export const ftse100Constituents = [
     "company": "IMI",
     "ticker": "IMI",
     "index": "FTSE100",
-    "sector": "GB00BGLP8L22",
+    "sector": "Electronic and Electrical Equipment",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -446,7 +446,7 @@ export const ftse100Constituents = [
     "company": "Imperial Brands",
     "ticker": "IMB",
     "index": "FTSE100",
-    "sector": "GB0004544929",
+    "sector": "Tobacco",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -455,7 +455,7 @@ export const ftse100Constituents = [
     "company": "Informa",
     "ticker": "INF",
     "index": "FTSE100",
-    "sector": "GB00BMJ6DW54",
+    "sector": "Media",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -464,7 +464,7 @@ export const ftse100Constituents = [
     "company": "International Airlines Group",
     "ticker": "IAG",
     "index": "FTSE100",
-    "sector": "ES0177542018",
+    "sector": "Travel and Leisure",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -473,7 +473,7 @@ export const ftse100Constituents = [
     "company": "Intertek",
     "ticker": "ITRK",
     "index": "FTSE100",
-    "sector": "GB0031638363",
+    "sector": "Industrial Support Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -482,7 +482,7 @@ export const ftse100Constituents = [
     "company": "Investec",
     "ticker": "INVP",
     "index": "FTSE100",
-    "sector": "GB00B17BBQ50",
+    "sector": "Banks",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -491,7 +491,7 @@ export const ftse100Constituents = [
     "company": "Ithaca Energy",
     "ticker": "ITH",
     "index": "FTSE100",
-    "sector": "GB00BPJHV584",
+    "sector": "Non-Renewable Energy",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -500,7 +500,7 @@ export const ftse100Constituents = [
     "company": "JD Sports",
     "ticker": "JD",
     "index": "FTSE100",
-    "sector": "GB00BM8Q5M07",
+    "sector": "Retailers",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -509,7 +509,7 @@ export const ftse100Constituents = [
     "company": "Kingfisher plc",
     "ticker": "KGF",
     "index": "FTSE100",
-    "sector": "GB0033195214",
+    "sector": "Retailers",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -518,7 +518,7 @@ export const ftse100Constituents = [
     "company": "Land Securities",
     "ticker": "LAND",
     "index": "FTSE100",
-    "sector": "GB00BYW0PQ60",
+    "sector": "Real Estate Investment Trusts",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -527,7 +527,7 @@ export const ftse100Constituents = [
     "company": "Legal & General",
     "ticker": "LGEN",
     "index": "FTSE100",
-    "sector": "GB0005603997",
+    "sector": "Life Insurance",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -536,7 +536,7 @@ export const ftse100Constituents = [
     "company": "Lion Finance Group",
     "ticker": "BGEO",
     "index": "FTSE100",
-    "sector": "GB00BF4HYT85",
+    "sector": "Banks",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -545,7 +545,7 @@ export const ftse100Constituents = [
     "company": "Lloyds Banking Group",
     "ticker": "LLOY",
     "index": "FTSE100",
-    "sector": "GB0008706128",
+    "sector": "Banks",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -554,7 +554,7 @@ export const ftse100Constituents = [
     "company": "London Stock Exchange Group",
     "ticker": "LSEG",
     "index": "FTSE100",
-    "sector": "GB00B0SWJX34",
+    "sector": "Finance and Credit Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -563,7 +563,7 @@ export const ftse100Constituents = [
     "company": "LondonMetric Property",
     "ticker": "LMP",
     "index": "FTSE100",
-    "sector": "GB00B4WFW713",
+    "sector": "Real Estate Investment Trusts",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -572,7 +572,7 @@ export const ftse100Constituents = [
     "company": "M&G",
     "ticker": "MNG",
     "index": "FTSE100",
-    "sector": "GB00BKFB1C65",
+    "sector": "Investment Banking and Brokerage Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -581,7 +581,7 @@ export const ftse100Constituents = [
     "company": "Marks & Spencer",
     "ticker": "MKS",
     "index": "FTSE100",
-    "sector": "GB0031274896",
+    "sector": "Personal Care, Drug and Grocery Stores",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -590,7 +590,7 @@ export const ftse100Constituents = [
     "company": "Melrose Industries",
     "ticker": "MRO",
     "index": "FTSE100",
-    "sector": "GB00BNGDN821",
+    "sector": "Aerospace and Defense",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -599,7 +599,7 @@ export const ftse100Constituents = [
     "company": "Metlen Energy & Metals",
     "ticker": "MTLN",
     "index": "FTSE100",
-    "sector": "GB00BTQGS779",
+    "sector": "Gas, Water and Multi-utilities",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -608,7 +608,7 @@ export const ftse100Constituents = [
     "company": "National Grid plc",
     "ticker": "NG",
     "index": "FTSE100",
-    "sector": "GB00BDR05C01",
+    "sector": "Gas, Water and Multi-utilities",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -617,7 +617,7 @@ export const ftse100Constituents = [
     "company": "NatWest Group",
     "ticker": "NWG",
     "index": "FTSE100",
-    "sector": "GB00BM8PJY71",
+    "sector": "Banks",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -626,7 +626,7 @@ export const ftse100Constituents = [
     "company": "Next plc",
     "ticker": "NXT",
     "index": "FTSE100",
-    "sector": "GB0032089863",
+    "sector": "Retailers",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -635,7 +635,7 @@ export const ftse100Constituents = [
     "company": "Pearson plc",
     "ticker": "PSON",
     "index": "FTSE100",
-    "sector": "GB0006776081",
+    "sector": "Media",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -644,7 +644,7 @@ export const ftse100Constituents = [
     "company": "Pershing Square Holdings",
     "ticker": "PSH",
     "index": "FTSE100",
-    "sector": "GG00BPFJTF46",
+    "sector": "Closed End Investments",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -653,7 +653,7 @@ export const ftse100Constituents = [
     "company": "Polar Capital Technology Trust",
     "ticker": "PCT",
     "index": "FTSE100",
-    "sector": "GB00BR3YV268",
+    "sector": "Closed End Investments",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -662,7 +662,7 @@ export const ftse100Constituents = [
     "company": "Prudential plc",
     "ticker": "PRU",
     "index": "FTSE100",
-    "sector": "GB0007099541",
+    "sector": "Life Insurance",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -671,7 +671,7 @@ export const ftse100Constituents = [
     "company": "Reckitt",
     "ticker": "RKT",
     "index": "FTSE100",
-    "sector": "GB00BSZBP530",
+    "sector": "Personal Care, Drug and Grocery Stores",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -680,7 +680,7 @@ export const ftse100Constituents = [
     "company": "RELX",
     "ticker": "REL",
     "index": "FTSE100",
-    "sector": "GB00B2B0DG97",
+    "sector": "Software and Computer Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -689,7 +689,7 @@ export const ftse100Constituents = [
     "company": "Rentokil Initial",
     "ticker": "RTO",
     "index": "FTSE100",
-    "sector": "GB00B082RF11",
+    "sector": "Industrial Support Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -698,7 +698,7 @@ export const ftse100Constituents = [
     "company": "Rio Tinto",
     "ticker": "RIO",
     "index": "FTSE100",
-    "sector": "GB0007188757",
+    "sector": "Industrial Metals and Mining",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -707,7 +707,7 @@ export const ftse100Constituents = [
     "company": "Rolls-Royce Holdings",
     "ticker": "RR",
     "index": "FTSE100",
-    "sector": "GB00B63H8491",
+    "sector": "Aerospace and Defense",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -716,7 +716,7 @@ export const ftse100Constituents = [
     "company": "Sage Group",
     "ticker": "SGE",
     "index": "FTSE100",
-    "sector": "GB00B8C3BL03",
+    "sector": "Software and Computer Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -725,7 +725,7 @@ export const ftse100Constituents = [
     "company": "Sainsbury's",
     "ticker": "SBRY",
     "index": "FTSE100",
-    "sector": "GB00B019KW72",
+    "sector": "Personal Care, Drug and Grocery Stores",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -734,7 +734,7 @@ export const ftse100Constituents = [
     "company": "Scottish Mortgage Investment Trust",
     "ticker": "SMT",
     "index": "FTSE100",
-    "sector": "GB00BLDYK618",
+    "sector": "Closed End Investments",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -743,7 +743,7 @@ export const ftse100Constituents = [
     "company": "Segro",
     "ticker": "SGRO",
     "index": "FTSE100",
-    "sector": "GB00B5ZN1N88",
+    "sector": "Real Estate Investment Trusts",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -752,7 +752,7 @@ export const ftse100Constituents = [
     "company": "Severn Trent",
     "ticker": "SVT",
     "index": "FTSE100",
-    "sector": "GB00B1FH8J72",
+    "sector": "Gas, Water and Multi-utilities",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -761,7 +761,7 @@ export const ftse100Constituents = [
     "company": "Shell plc",
     "ticker": "SHEL",
     "index": "FTSE100",
-    "sector": "GB00BP6MXD84",
+    "sector": "Non-Renewable Energy",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -770,7 +770,7 @@ export const ftse100Constituents = [
     "company": "Smith & Nephew",
     "ticker": "SN",
     "index": "FTSE100",
-    "sector": "GB0009223206",
+    "sector": "Medical Equipment and Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -779,7 +779,7 @@ export const ftse100Constituents = [
     "company": "Smiths Group",
     "ticker": "SMIN",
     "index": "FTSE100",
-    "sector": "GB00B1WY2338",
+    "sector": "General Industrials",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -788,7 +788,7 @@ export const ftse100Constituents = [
     "company": "Spirax Group",
     "ticker": "SPX",
     "index": "FTSE100",
-    "sector": "GB00BWFGQN14",
+    "sector": "Industrial Engineering",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -797,7 +797,7 @@ export const ftse100Constituents = [
     "company": "SSE plc",
     "ticker": "SSE",
     "index": "FTSE100",
-    "sector": "GB0007908733",
+    "sector": "Electricity",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -806,7 +806,7 @@ export const ftse100Constituents = [
     "company": "St. James's Place",
     "ticker": "STJ",
     "index": "FTSE100",
-    "sector": "GB0007669376",
+    "sector": "Investment Banking and Brokerage Services",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -815,7 +815,7 @@ export const ftse100Constituents = [
     "company": "Standard Chartered",
     "ticker": "STAN",
     "index": "FTSE100",
-    "sector": "GB0004082847",
+    "sector": "Banks",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -824,7 +824,7 @@ export const ftse100Constituents = [
     "company": "Standard Life",
     "ticker": "SDLF",
     "index": "FTSE100",
-    "sector": "GB00BGXQNP29",
+    "sector": "Life Insurance",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -833,7 +833,7 @@ export const ftse100Constituents = [
     "company": "Tesco",
     "ticker": "TSCO",
     "index": "FTSE100",
-    "sector": "GB00BLGZ9862",
+    "sector": "Personal Care, Drug and Grocery Stores",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -842,7 +842,7 @@ export const ftse100Constituents = [
     "company": "Tritax Big Box REIT",
     "ticker": "BBOX",
     "index": "FTSE100",
-    "sector": "GB00BG49KP99",
+    "sector": "Real Estate Investment Trusts",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -851,7 +851,7 @@ export const ftse100Constituents = [
     "company": "Unilever",
     "ticker": "ULVR",
     "index": "FTSE100",
-    "sector": "GB00BVZK7T90",
+    "sector": "Personal Care, Drug and Grocery Stores",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -860,7 +860,7 @@ export const ftse100Constituents = [
     "company": "United Utilities",
     "ticker": "UU",
     "index": "FTSE100",
-    "sector": "GB00B39J2M42",
+    "sector": "Gas, Water and Multi-utilities",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -869,7 +869,7 @@ export const ftse100Constituents = [
     "company": "Vodafone Group",
     "ticker": "VOD",
     "index": "FTSE100",
-    "sector": "GB00BH4HKS39",
+    "sector": "Telecommunications Service Providers",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -878,7 +878,7 @@ export const ftse100Constituents = [
     "company": "Weir",
     "ticker": "WEIR",
     "index": "FTSE100",
-    "sector": "GB0009465807",
+    "sector": "Industrial Engineering",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -887,7 +887,7 @@ export const ftse100Constituents = [
     "company": "Whitbread",
     "ticker": "WTB",
     "index": "FTSE100",
-    "sector": "GB00B1KJJ408",
+    "sector": "Travel and Leisure",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   },
@@ -896,7 +896,7 @@ export const ftse100Constituents = [
     "company": "WPP",
     "ticker": "WPP",
     "index": "FTSE100",
-    "sector": "JE00B8KF9B49",
+    "sector": "Media",
     "currency": "GBP",
     "source": "https://en.wikipedia.org/wiki/FTSE_100_Index"
   }
@@ -1002,20 +1002,6 @@ export const sp500Constituents = [
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },
   {
-    "id": "aes-corporation",
-    "company": "AES Corporation",
-    "ticker": "AES",
-    "cik": "0000874761",
-    "index": "SP500",
-    "sector": "Utilities",
-    "subIndustry": "Independent Power Producers & Energy Traders",
-    "headquarters": "Arlington, Virginia",
-    "dateAdded": "1998-10-02",
-    "founded": "1981",
-    "currency": "USD",
-    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-  },
-  {
     "id": "aflac",
     "company": "Aflac",
     "ticker": "AFL",
@@ -1095,20 +1081,6 @@ export const sp500Constituents = [
     "subIndustry": "Specialty Chemicals",
     "headquarters": "Charlotte, North Carolina",
     "dateAdded": "2016-07-01",
-    "founded": "1994",
-    "currency": "USD",
-    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-  },
-  {
-    "id": "alexandria-real-estate-equities",
-    "company": "Alexandria Real Estate Equities",
-    "ticker": "ARE",
-    "cik": "0001035443",
-    "index": "SP500",
-    "sector": "Real Estate",
-    "subIndustry": "Office REITs",
-    "headquarters": "Pasadena, California",
-    "dateAdded": "2017-03-20",
     "founded": "1994",
     "currency": "USD",
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
@@ -1772,20 +1744,6 @@ export const sp500Constituents = [
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },
   {
-    "id": "bio-techne",
-    "company": "Bio-Techne",
-    "ticker": "TECH",
-    "cik": "0000842023",
-    "index": "SP500",
-    "sector": "Health Care",
-    "subIndustry": "Life Sciences Tools & Services",
-    "headquarters": "Minneapolis, Minnesota",
-    "dateAdded": "2021-08-30",
-    "founded": "1976",
-    "currency": "USD",
-    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-  },
-  {
     "id": "biogen",
     "company": "Biogen",
     "ticker": "BIIB",
@@ -2286,6 +2244,20 @@ export const sp500Constituents = [
     "headquarters": "Stamford, Connecticut",
     "dateAdded": "2016-09-08",
     "founded": "1993",
+    "currency": "USD",
+    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+  },
+  {
+    "id": "cheniere-energy",
+    "company": "Cheniere Energy",
+    "ticker": "LNG",
+    "cik": "0000003570",
+    "index": "SP500",
+    "sector": "Energy",
+    "subIndustry": "Oil & Gas Storage & Transportation",
+    "headquarters": "Houston, Texas",
+    "dateAdded": "2026-12-21",
+    "founded": "1996",
     "currency": "USD",
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },
@@ -5426,20 +5398,6 @@ export const sp500Constituents = [
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },
   {
-    "id": "mosaic-company-the",
-    "company": "Mosaic Company (The)",
-    "ticker": "MOS",
-    "cik": "0001285785",
-    "index": "SP500",
-    "sector": "Materials",
-    "subIndustry": "Fertilizers & Agricultural Chemicals",
-    "headquarters": "Tampa, Florida",
-    "dateAdded": "2011-09-26",
-    "founded": "2004 (1865 / 1909)",
-    "currency": "USD",
-    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-  },
-  {
     "id": "motorola-solutions",
     "company": "Motorola Solutions",
     "ticker": "MSI",
@@ -6434,6 +6392,20 @@ export const sp500Constituents = [
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },
   {
+    "id": "rocket-companies",
+    "company": "Rocket Companies",
+    "ticker": "RKT",
+    "cik": "0001805284",
+    "index": "SP500",
+    "sector": "Financials",
+    "subIndustry": "Commercial & Residential Mortgage Finance",
+    "headquarters": "Detroit, Michigan",
+    "dateAdded": "2026-12-04",
+    "founded": "1985",
+    "currency": "USD",
+    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+  },
+  {
     "id": "rockwell-automation",
     "company": "Rockwell Automation",
     "ticker": "ROK",
@@ -6444,6 +6416,20 @@ export const sp500Constituents = [
     "headquarters": "Milwaukee, Wisconsin",
     "dateAdded": "2000-03-12",
     "founded": "1903",
+    "currency": "USD",
+    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+  },
+  {
+    "id": "roivant-sciences",
+    "company": "Roivant Sciences",
+    "ticker": "ROIV",
+    "cik": "0001635088",
+    "index": "SP500",
+    "sector": "Health Care",
+    "subIndustry": "Biotechnology",
+    "headquarters": "New York City, New York",
+    "dateAdded": "2026-12-21",
+    "founded": "2014",
     "currency": "USD",
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },
@@ -6626,6 +6612,20 @@ export const sp500Constituents = [
     "headquarters": "Santa Clara, California",
     "dateAdded": "2019-11-21",
     "founded": "2003",
+    "currency": "USD",
+    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+  },
+  {
+    "id": "sharkninja",
+    "company": "SharkNinja",
+    "ticker": "SN",
+    "cik": "0001957132",
+    "index": "SP500",
+    "sector": "Consumer Discretionary",
+    "subIndustry": "Household Appliances",
+    "headquarters": "Needham, Massachusetts",
+    "dateAdded": "2026-12-02",
+    "founded": "1994",
     "currency": "USD",
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },

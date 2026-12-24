@@ -95,7 +95,9 @@ function Profile({ company, record, onYear }) {
     ? [["Cash fees", "nedFees"], ["Equity awards", "ltip"], ["Option awards", "optionAwards"], ["Other compensation", "pensionBenefits"]].filter(([, field]) => record[field] != null)
     : executiveComponents;
   const filing = record.index === "SP500" ? "SEC proxy statement" : "Annual report";
-  const provenance = record.source === "manual"
+  const provenance = record.source === "annual-report"
+    ? `Checked against the annual report, ${record.sourceUrl?.includes("#page=") ? "PDF page" : "page"} ${record.page}`
+    : record.source === "manual"
     ? record.sourceUrl ? "Manually sourced" : "Historical seed · no filing link"
     : record.sourceUrl ? "Filing extraction" : "Source unavailable";
   return (
@@ -118,6 +120,7 @@ function Profile({ company, record, onYear }) {
         <p className="research-eyebrow">{isNed ? "Total director compensation" : "Total compensation"}</p>
         <strong className="remi-data">{formatCompactMoney(record.totalCompensation, record.currency)}</strong>
         <span className="remi-data">{record.currency}</span>
+        {record.partYear ? <p className="research-profile-note">{record.partYear}</p> : null}
       </div>
 
       <dl className="research-profile-components">
@@ -134,7 +137,7 @@ function Profile({ company, record, onYear }) {
       <footer className="research-profile-source">
         <div><span>{provenance}</span>{record.lastUpdated ? <span>Record updated {formatVintageDate(record.lastUpdated)}</span> : null}</div>
         {record.sourceUrl ? <a href={record.sourceUrl} target="_blank" rel="noreferrer"><FileText size={15} />{filing}<ArrowUpRight size={13} /></a> : null}
-        {company.refresh?.outcome === "unavailable" ? <p>Latest check unavailable · showing the last published record.</p> : null}
+        {company.refresh?.outcome === "unavailable" && record?.source !== "annual-report" ? <p>Latest check unavailable · showing the last published record.</p> : null}
       </footer>
     </>
   );
