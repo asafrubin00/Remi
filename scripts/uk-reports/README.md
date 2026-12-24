@@ -19,3 +19,6 @@ A figure is only accepted when the printed number is on the page Codex cites, an
 each director's pay add up to the printed total, and, where there are two readings, both agree. Anything else is left out and listed as a gap.
 
 Years are labelled by the calendar year in which the financial year ends.
+
+BAT, Haleon, National Grid, Rio Tinto and Unilever come from their Form 20-F on sec.gov, a web page rather than a PDF.
+`sec-pages.py` splits those by the page numbers printed in the report. Their tables are typed in `readings.txt`.

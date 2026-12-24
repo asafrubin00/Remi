@@ -40,6 +40,8 @@ test("adds report years beside a sourced manual year and keeps the pay currency"
   assert.equal(company.directors[0].id, "old");
   assert.equal(company.directors[0].years[2024].totalCompensation, 8);
   assert.equal(company.directors[0].years[2025].sourceUrl, "https://example.org/report.pdf#page=3");
+  const webPage = applyAnnualReport(seed, { ...report, sourceUrl: "https://example.org/20f.htm" });
+  assert.equal(webPage.directors[0].years[2025].sourceUrl, "https://example.org/20f.htm");
   assert.equal(company.directors[0].years[2025].sayOnPayPct, 91.2);
   const item = { id: "example", company: "Example", index: "FTSE100", currency: "GBP", sector: "GB00B1YW4409" };
   const [published] = applyPublishedData([company], [{ index: "FTSE100", constituents: [item], records: {}, checks: {} }]);

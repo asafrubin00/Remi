@@ -67,7 +67,8 @@ function buildYear(type, figures, report) {
     sayOnPayPct: isReportYear ? report.vote?.pct ?? null : null,
     partYear: figures.partYear ?? null,
     source: "annual-report",
-    sourceUrl: `${report.sourceUrl}#page=${figures.page}`,
+    // A web page, such as a Form 20-F on sec.gov, has no PDF page to jump to.
+    sourceUrl: /\.html?$/i.test(report.sourceUrl) ? report.sourceUrl : `${report.sourceUrl}#page=${figures.page}`,
     page: figures.page,
     lastUpdated: report.checkedAt
   };

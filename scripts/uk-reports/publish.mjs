@@ -11,6 +11,7 @@ const shortKey = (name) => { const parts = normalizeDirectorNameKey(name).split(
 const near = (a, b) => Math.abs((a || 0) - (b || 0)) <= Math.max(1000, Math.abs(b || 0) * 0.02);
 // In the report, but without a figure we could read or publish.
 const unread = { gsk: ["Elizabeth Anderson", "Charles Bancroft", "Hal Barron", "Anne Beal", "Hal Dietz", "Jeannie Lee", "Vishal Sikka"], // paid in dollars, the rest in pounds
+  "rio-tinto": ["Dominic Barton", "Dean Dalla Valle", "Simon Henry", "Kaisa Hietala", "Sam Laidlaw", "Susan Lloyd-Hurwitz", "Martina Merz", "Jennifer Nason", "Joc O'Rourke", "Sharon Thorne", "Ngaire Woods", "Ben Wyatt"], // printed in dollars, the executives in pounds
   diploma: ["David Lowden"], "bt-group": ["Raphael Kübler", "Sunil Bharti Mittal", "Gopal Vittal"] };
 // Full names where the pay table prints a short one.
 const fullNames = { "endeavour-mining": { Venkat: "Srinivasan Venkatakrishnan" } };

@@ -96,7 +96,7 @@ function Profile({ company, record, onYear }) {
     : executiveComponents;
   const filing = record.index === "SP500" ? "SEC proxy statement" : "Annual report";
   const provenance = record.source === "annual-report"
-    ? `Checked against the annual report, PDF page ${record.page}`
+    ? `Checked against the annual report, ${record.sourceUrl?.includes("#page=") ? "PDF page" : "page"} ${record.page}`
     : record.source === "manual"
     ? record.sourceUrl ? "Manually sourced" : "Historical seed · no filing link"
     : record.sourceUrl ? "Filing extraction" : "Source unavailable";

@@ -460,3 +460,60 @@ n p123 Amparo Moraleda | Non-Executive Director | 2026 f185 o11 = 196 | 2025 f18
 n p123 Anne-Françoise Nesmes | Non-Executive Director | 2026 f101 o9 = 110 (Joined the board 29 July 2025)
 n p123 Christine Ramon | Non-Executive Director | 2026 f138 o10 = 148 | 2025 f115 o15 = 130
 n p123 David Nish | Former Non-Executive Director | 2026 f62 o15 = 77 (Left the board 29 July 2025) | 2025 f190 o20 = 210
+@british-american-tobacco 2025-12-31 GBP 1000
+e p62 Tadeu Marroco | Chief Executive | 2025 s1410 o212 o249 o8 b2743 l1954 = 6576 | 2024 s1374 o206 o206 o4 b2700 l1606 = 6096
+e p62 Soraya Benchikh | Former Chief Financial Officer | 2025 s525 o69 o357 b817 = 1768 (Left the board 26 August 2025) | 2024 s533 o70 o411 o2 b796 o2969 = 4781 (Joined 1 May 2024; includes buy-out awards)
+n p70 Luc Jobin | Chair | 2025 f736 o19 = 755 | 2024 f711 o17 = 728
+n p70 Kandy Anand | Non-Executive Director | 2025 f105 f58 o8 = 171 | 2024 f104 f48 o4 = 156
+n p70 Karen Guerra | Non-Executive Director | 2025 f105 f33 o3 = 141 | 2024 f104 f29 o3 = 136
+n p70 Holly Keller Koeppel | Non-Executive Director | 2025 f148 f33 o206 = 387 | 2024 f133 f38 o3 = 174
+n p70 Uta Kemmerich-Keil | Non-Executive Director | 2025 f92 f29 o9 = 130 (Joined the board 17 February 2025)
+n p70 Véronique Laury | Non-Executive Director | 2025 f105 f33 o2 = 140 | 2024 f104 f29 o3 = 136
+n p70 Darrell Thomas | Non-Executive Director | 2025 f105 f58 o161 = 324 | 2024 f104 f48 o4 = 156
+n p70 Serpil Timuray | Non-Executive Director | 2025 f105 f33 o4 = 142 | 2024 f104 f29 o4 = 137
+n p70 Matthew Wright | Non-Executive Director | 2025 f17 f6 o1 = 24 (Joined the board 1 November 2025)
+n p70 Murray Kessler | Former Non-Executive Director | 2025 f14 f4 = 18 (Left the board 17 February 2025) | 2024 f104 f29 o55 = 188
+@haleon 2025-12-31 GBP 1000 ratio 76 p98
+e p93 Brian McNamara | Chief Executive Officer | 2025 s1341 o135 o94 b1290 l5370 = 8230 | 2024 s1292 o122 o90 b1520 l6208 = 9232
+e p93 Dawn Allen | Chief Financial Officer | 2025 s749 o33 o52 b709 o1513 = 3056 (Includes buy-out awards) | 2024 s133 o15 o9 b150 o2127 = 2434 (Joined 28 October 2024; includes buy-out awards)
+n p101 Sir Dave Lewis | Former Chair | 2025 f751 o16.2 = 767 (Left the board 31 December 2025) | 2024 f724 o17.4 = 741
+n p101 Vindi Banga | Senior Independent Director | 2025 f152 o0.7 = 153 (Became Chair 1 January 2026) | 2024 f148 o1.3 = 149
+n p101 Nancy Avila | Non-Executive Director | 2025 f102 o3.0 = 105 | 2024 f33 = 33 (Joined the board 1 September 2024)
+n p101 Marie-Anne Aymerich | Non-Executive Director | 2025 f136 o4.5 = 141 | 2024 f128 o1.6 = 130
+n p101 Bláthnaid Bergin | Non-Executive Director | 2025 f87 o0.4 = 87 (Joined the board 24 February 2025)
+n p101 Tracy Clarke | Non-Executive Director | 2025 f142 o1.6 = 144 | 2024 f138 o0.6 = 139
+n p101 Dame Vivienne Cox | Non-Executive Director | 2025 f132 o1.6 = 134 | 2024 f128 o2.3 = 130
+n p101 Asmita Dubey | Non-Executive Director | 2025 f102 o1.0 = 103 | 2024 f98 o0.5 = 99
+n p101 Matt Shattock | Non-Executive Director | 2025 f60 o1.0 = 61 (Joined the board 1 June 2025)
+n p101 Alan Stewart | Non-Executive Director | 2025 f142 o1.2 = 143 | 2024 f43 o0.3 = 43 (Joined the board 1 September 2024)
+n p101 Bryan Supran | Former Non-Executive Director | 2025 f0 o1.4 = 1 (Took no fee; left the board 25 February 2025)
+@national-grid 2026-03-31 GBP 1000 ratio 52 p120
+e p111 Zoë Yujnovich | Chief Executive | 2026 s758 o294 o91 b1126 o4200 = 6469 (Joined the board 1 September 2025, Chief Executive from 17 November 2025; includes buy-out awards. The pay ratio covers both chief executives.)
+e p111 Andy Agg | Chief Financial Officer | 2026 s811 o21 o97 b1131 l2799 = 4859 | 2025 s773 o25 o93 b874 l2134 = 3899
+e p111 John Pettigrew | Former Chief Executive | 2026 s768 o39 o92 b1094 = 1993 (Left the board 16 November 2025) | 2025 s1175 o40 o141 b1349 l3783 = 6488
+n p122 Paula Rosput Reynolds | Chair | 2026 f753 o50 = 803 | 2025 f724 o51 = 775
+n p122 Anne Robinson | Non-Executive Director | 2026 f133 o2 = 135 | 2025 f121 o1 = 123
+n p122 Earl Shipp | Non-Executive Director | 2026 f139 o6 = 145 | 2025 f129 o7 = 136
+n p122 Iain Mackay | Non-Executive Director | 2026 f164 o0 = 165 | 2025 f158 o40 = 198
+n p122 Ian Livingston | Non-Executive Director | 2026 f199 o1 = 199 | 2025 f189 o1 = 190
+n p122 Jacqui Ferguson | Non-Executive Director | 2026 f136 o2 = 138 | 2025 f123 o3 = 126
+n p122 Jonathan Silver | Non-Executive Director | 2026 f131 o2 = 133 | 2025 f120 o4 = 124
+n p122 Martha Wyrsch | Non-Executive Director | 2026 f146 o11 = 157 | 2025 f134 o10 = 145
+n p122 Tony Wood | Non-Executive Director | 2026 f133 o5 = 137 | 2025 f118 o6 = 124
+@rio-tinto 2025-12-31 GBP 1000 ratio 23 p142
+e p131 Simon Trott | Chief Executive | 2025 s472 o636 o66 b352 b352 = 1878 (From appointment on 25 August 2025. The pay ratio covers both chief executives.)
+e p131 Jakob Stausholm | Former Chief Executive | 2025 s891 o109 o125 b1085 = 2210 (Left the board 24 August 2025) | 2024 s1277 o168 o179 b636 b636 l449 l229 = 3574
+e p131 Peter Cunningham | Chief Financial Officer | 2025 s780 o30 o109 b466 b466 = 1851 | 2024 s756 o44 o106 b376 b377 l45 l23 = 1727
+@unilever 2025-12-31 EUR 1000 ratio 62 p105
+e p96 Fernando Fernandez | Chief Executive Officer | 2025 s1711 o374 b1752 l1791 = 5628 (Chief Financial Officer until 28 February 2025, then Chief Executive. The pay ratio covers both chief executives.) | 2024 s1175 o751 b1720 l1478 = 5124 (As Chief Financial Officer)
+e p96 Srinivas Phatak | Chief Financial Officer | 2025 s343 o224 b288 l686 = 1541 (From appointment on 16 September 2025)
+e p96 Hein Schumacher | Former Chief Executive Officer | 2025 s308 b324 = 632 (Stepped down 1 March 2025) | 2024 s1850 o316 b3386 = 5552
+n p102 Ian Meakins | Chair | 2025 f829 o10 = 839 | 2024 f778 = 778
+n p102 Adrian Hennah | Non-Executive Director | 2025 f184 = 184 | 2024 f171 = 171
+n p102 Andrea Jung | Former Non-Executive Director | 2025 f74 o27 = 101 (Left the board May 2025) | 2024 f218 = 218
+n p102 Susan Kilsby | Non-Executive Director | 2025 f225 o75 = 300 | 2024 f169 = 169
+n p102 Ruby Lu | Non-Executive Director | 2025 f173 o70 = 243 | 2024 f157 = 157
+n p102 Judith McKenna | Non-Executive Director | 2025 f178 o119 = 297 | 2024 f125 = 125
+n p102 Nelson Peltz | Non-Executive Director | 2025 f143 o40 = 183 | 2024 f136 = 136
+n p102 Benoît Potier | Non-Executive Director | 2025 f173 o17 = 190
+n p102 Zoe Yujnovich | Non-Executive Director | 2025 f136 o1 = 137
