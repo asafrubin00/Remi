@@ -4,7 +4,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.3i.com/investor-relations/annual-report-2026/downloads/3i-Group-Annual-Report-and-accounts-FY2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 96.52,
    "url": "https://www.3i.com/media/shkpaiis/poll-results.pdf",
@@ -226,7 +226,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.aberdeenplc.com/docs?editionId=9eb45586-7568-427c-9aa1-161b26ebc524",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -459,7 +459,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "USD",
   "sourceUrl": "https://cdn-webportal.airtelstream.net/website/investor/main/pdf/Airtel_Africa_plc_Annual_Report_and_Accounts_2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 98.33,
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/47425_AIRTEL_AFRICA_PLC-RESUL_OF_AGM_CORPORATE_ACTIONS_JULY_2026.pdf",
@@ -724,7 +724,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.alliancewitan.com/api/document/zhcddtp5/4041-alliance-witan-annual-report_interactive.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 98.68,
    "url": "https://www.alliancewitan.com/api/document/br1od4kl/results-of-the-2026-annual-general-meeting-branded.pdf",
@@ -934,7 +934,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/investors/annual-reporting/2025/aa-annual-report-full-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 95.91,
    "url": "https://www.londonstockexchange.com/en/news/article/AAL/result-of-agm/17570187",
@@ -1177,7 +1177,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "USD",
   "sourceUrl": "https://www.antofagasta.co.uk/media/4905/49913-antofagasta-ar25-web-ready.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 97.67,
    "url": "https://www.antofagasta.co.uk/media/4944/20260507-anto-agm-2026-agm-poll-voting-results.pdf",
@@ -1463,7 +1463,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.astrazeneca.com/content/dam/az/Investor_Relations/annual-report-2025/pdf/AstraZeneca_AR_2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 96.78,
    "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/Results-of-Annual-General-Meeting-held-on-9-April-2026.pdf",
@@ -1782,7 +1782,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://plc.autotrader.co.uk/media/d4wcf00t/at-ar26-web.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 98.81,
    "url": "https://plc.autotrader.co.uk/media/hrre2ch4/agm-rns-2026-23.pdf",
@@ -2045,7 +2045,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://static.aviva.io/content/dam/aviva-corporate/documents/investors/pdfs/reports/2025/annual-report-and-accounts-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 96.89,
    "url": "https://static.aviva.io/content/dam/aviva-corporate/documents/investors/pdfs/agm/2026/aviva-plc-agm-2026-voting-results-announcement.pdf",
@@ -2346,7 +2346,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.babcockinternational.com/wp-content/uploads/2026/07/Babcock-Annual-Report-and-Financial-Statements-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -2590,7 +2590,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 96.95,
    "url": "https://www.balfourbeatty.com/investors/shareholder-centre/agm/",
@@ -2834,7 +2834,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -3136,7 +3136,7 @@ export const annualReports = {
   "yearEnd": "2026-06-28",
   "currency": "GBP",
   "sourceUrl": "https://www.barrattredrow.co.uk/~/media/Files/B/Barratt-Developments-V2/documents/annual-report-2026/barratt-redrow-plc-annual-report-and-accounts-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 99.86,
    "url": "https://otp.tools.investis.com/clients/uk/barratt2/rns/regulatory-story.aspx?cid=1055&newsid=2119420",
@@ -3397,7 +3397,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.bp.com/api/files/6cqieuqhq4no/master/33M2iHp8A6d07McKzKqLNP/12b5d4eccb4e02093d1ad9efc0d6a746/bp-annual-report-and-form-20f-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -3721,11 +3721,274 @@ export const annualReports = {
    }
   ]
  },
+ "british-american-tobacco": {
+  "yearEnd": "2025-12-31",
+  "currency": "GBP",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1303523/000130352326000017/bti-20251231.htm",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
+  "vote": {
+   "pct": 98.48,
+   "url": "https://tools.eurolandir.com/tools/Pressreleases/GetPressRelease/?ID=7943310&companycode=uk-bats&lang=en-GB&v=",
+   "agm": "2026-04-15"
+  },
+  "gaps": [],
+  "people": [
+   {
+    "name": "Tadeu Marroco",
+    "type": "executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "salary": 1374000,
+      "bonus": 2700000,
+      "ltip": 1606000,
+      "pensionBenefits": 416000,
+      "total": 6096000,
+      "page": 62,
+      "corrects": true
+     },
+     "2025": {
+      "year": 2025,
+      "salary": 1410000,
+      "bonus": 2743000,
+      "ltip": 1954000,
+      "pensionBenefits": 469000,
+      "total": 6576000,
+      "page": 62
+     }
+    },
+    "role": "Chief Executive"
+   },
+   {
+    "name": "Soraya Benchikh",
+    "type": "executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "salary": 533000,
+      "bonus": 796000,
+      "pensionBenefits": 3452000,
+      "total": 4781000,
+      "page": 62,
+      "partYear": "Joined 1 May 2024; includes buy-out awards"
+     },
+     "2025": {
+      "year": 2025,
+      "salary": 525000,
+      "bonus": 817000,
+      "pensionBenefits": 426000,
+      "total": 1768000,
+      "page": 62,
+      "partYear": "Left the board 26 August 2025"
+     }
+    },
+    "role": "Former Chief Financial Officer"
+   },
+   {
+    "name": "Luc Jobin",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 17000,
+      "fees": 711000,
+      "total": 728000,
+      "page": 70
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 19000,
+      "fees": 736000,
+      "total": 755000,
+      "page": 70
+     }
+    },
+    "role": "Chair"
+   },
+   {
+    "name": "Kandy Anand",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 4000,
+      "fees": 152000,
+      "total": 156000,
+      "page": 70
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 8000,
+      "fees": 163000,
+      "total": 171000,
+      "page": 70
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Karen Guerra",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 3000,
+      "fees": 133000,
+      "total": 136000,
+      "page": 70
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 3000,
+      "fees": 138000,
+      "total": 141000,
+      "page": 70
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Holly Keller Koeppel",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 3000,
+      "fees": 171000,
+      "total": 174000,
+      "page": 70
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 206000,
+      "fees": 181000,
+      "total": 387000,
+      "page": 70
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Uta Kemmerich-Keil",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 9000,
+      "fees": 121000,
+      "total": 130000,
+      "page": 70,
+      "partYear": "Joined the board 17 February 2025"
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Véronique Laury",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 3000,
+      "fees": 133000,
+      "total": 136000,
+      "page": 70
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 2000,
+      "fees": 138000,
+      "total": 140000,
+      "page": 70
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Darrell Thomas",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 4000,
+      "fees": 152000,
+      "total": 156000,
+      "page": 70
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 161000,
+      "fees": 163000,
+      "total": 324000,
+      "page": 70
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Serpil Timuray",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 4000,
+      "fees": 133000,
+      "total": 137000,
+      "page": 70
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 4000,
+      "fees": 138000,
+      "total": 142000,
+      "page": 70
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Matthew Wright",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 1000,
+      "fees": 23000,
+      "total": 24000,
+      "page": 70,
+      "partYear": "Joined the board 1 November 2025"
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Murray Kessler",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 55000,
+      "fees": 133000,
+      "total": 188000,
+      "page": 70
+     },
+     "2025": {
+      "year": 2025,
+      "fees": 18000,
+      "total": 18000,
+      "page": 70,
+      "partYear": "Left the board 17 February 2025"
+     }
+    },
+    "role": "Former Non-Executive Director"
+   }
+  ]
+ },
  "british-land": {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.britishland.com/media/nq2p0biq/british-land_ara26.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 97.88,
    "url": "https://www.britishland.com/media/u0hhqkv0/agm-poll-results-rns.pdf",
@@ -3959,7 +4222,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2026/2026-bt-group-annual-report-accessible.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 98.14,
    "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-general-meeting/2026/2026-bt-group-plc-agm-summary-of-votes-cast.pdf",
@@ -4210,7 +4473,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.bunzl.com/media/5msdlthc/bunzl-annual-report-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 94.38,
    "url": "https://www.bunzl.com/media/vjtolugg/rns-agm-results-2026_website.pdf",
@@ -4460,7 +4723,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.centrica.com/media/ckfb0qxj/annual-report-and-accounts-2025-untagged.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 87.72,
    "url": "https://www.centrica.com/media/ce2haq3i/centrica-agm-poll-results-7-may-2026-bau.pdf",
@@ -4725,7 +4988,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.cocacolaep.com/assets/Global/Investors/2025-Annual-Report/CCEP-Annual-Report-and-Form-20-F-2025-Interactive_Accessible_v2.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 99.03,
    "url": "https://www.cocacolaep.com/investors/regulatory-filings-and-news/regulatory-filings/result-of-agm/",
@@ -5117,7 +5380,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.convatecgroup.com/siteassets/investors/ec1372707_convatec-ar-2025_aw_interactive.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -5345,7 +5608,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "EUR",
   "sourceUrl": "https://reports.ticker.app/213800UPS1QEE4TD3T45/2026-06-17/NI-000146915.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -5590,7 +5853,7 @@ export const annualReports = {
   "yearEnd": "2026-06-30",
   "currency": "GBP",
   "sourceUrl": "https://www.diageo.com/~/media/Files/D/Diageo-V2/Diageo-Corp/investors/results-reports-and-events/annual-reports/2026/annual-report-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 97.92,
    "url": "https://www.diageo.com/en/investors/shareholder-centre/agm/historical-agm",
@@ -5836,7 +6099,7 @@ export const annualReports = {
   "yearEnd": "2026-09-30",
   "currency": "GBP",
   "sourceUrl": "https://www.directorstalkinterviews.com/wp-content/uploads/2026/12/diploma-annual-report-and-accounts-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [
    "David Lowden"
@@ -6043,7 +6306,7 @@ export const annualReports = {
   "yearEnd": "2026-09-30",
   "currency": "GBP",
   "sourceUrl": "https://s203.q4cdn.com/522538739/files/content_files/51803_easyjet_AR26_Interactive-Web.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -6254,7 +6517,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "USD",
   "sourceUrl": "https://www.endeavourmining.com/download_file/view/5a62cf96-0955-44ac-afec-2828df2ecab1/",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [
    "Sébastien de Montessus"
@@ -6445,7 +6708,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://docs.columbiathreadneedle.com/documents/FandC%20-%20Annual%20Report%20and%20Accounts.pdf?inline=true",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 95.57,
    "url": "https://docs.columbiathreadneedle.com/documents/F%26C%20AGM%20Results%202026.pdf?inline=true",
@@ -6659,7 +6922,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "USD",
   "sourceUrl": "https://www.fresnilloplc.com/media/jwggz1pk/fresnillo-annual-report-2025-web.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -7002,7 +7265,7 @@ export const annualReports = {
   "yearEnd": "2026-05-31",
   "currency": "GBP",
   "sourceUrl": "https://assets.ctfassets.net/ost7hseic9hc/1C4g3JYVr04ZCkPb39ygIA/93055850ed01cc1fa1da261e29a57fa5/Accounts_2025-26_FINAL_v2.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -7221,7 +7484,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "USD",
   "sourceUrl": "https://www.glencore.com/.rest/api/v1/documents/static/9b103e11-72e7-40bf-ae7c-eabe57361522/GLEN-2025-Annual-Report.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -7410,7 +7673,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.gsk.com/media/mrbdox30/corporate-governance-and-remuneration-report-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [
    "Elizabeth Anderson",
@@ -7531,11 +7794,289 @@ export const annualReports = {
    }
   ]
  },
+ "haleon": {
+  "yearEnd": "2025-12-31",
+  "currency": "GBP",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1900304/000110465926027443/hln-20251231x20f.htm",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
+  "vote": null,
+  "gaps": [],
+  "people": [
+   {
+    "name": "Brian McNamara",
+    "type": "executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "salary": 1292000,
+      "bonus": 1520000,
+      "ltip": 6208000,
+      "pensionBenefits": 212000,
+      "total": 9232000,
+      "page": 93
+     },
+     "2025": {
+      "year": 2025,
+      "salary": 1341000,
+      "bonus": 1290000,
+      "ltip": 5370000,
+      "pensionBenefits": 229000,
+      "total": 8230000,
+      "page": 93,
+      "payRatio": 76
+     }
+    },
+    "role": "Chief Executive Officer"
+   },
+   {
+    "name": "Dawn Allen",
+    "type": "executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "salary": 133000,
+      "bonus": 150000,
+      "pensionBenefits": 2151000,
+      "total": 2434000,
+      "page": 93,
+      "partYear": "Joined 28 October 2024; includes buy-out awards"
+     },
+     "2025": {
+      "year": 2025,
+      "salary": 749000,
+      "bonus": 709000,
+      "pensionBenefits": 1598000,
+      "total": 3056000,
+      "page": 93,
+      "partYear": "Includes buy-out awards"
+     }
+    },
+    "role": "Chief Financial Officer"
+   },
+   {
+    "name": "Sir Dave Lewis",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 17400,
+      "fees": 724000,
+      "total": 741000,
+      "page": 101,
+      "corrects": true
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 16200,
+      "fees": 751000,
+      "total": 767000,
+      "page": 101,
+      "partYear": "Left the board 31 December 2025"
+     }
+    },
+    "role": "Former Chair"
+   },
+   {
+    "name": "Vindi Banga",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 1300,
+      "fees": 148000,
+      "total": 149000,
+      "page": 101
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 700,
+      "fees": 152000,
+      "total": 153000,
+      "page": 101,
+      "partYear": "Became Chair 1 January 2026"
+     }
+    },
+    "role": "Senior Independent Director"
+   },
+   {
+    "name": "Nancy Avila",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "fees": 33000,
+      "total": 33000,
+      "page": 101,
+      "partYear": "Joined the board 1 September 2024"
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 3000,
+      "fees": 102000,
+      "total": 105000,
+      "page": 101
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Marie-Anne Aymerich",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 1600,
+      "fees": 128000,
+      "total": 130000,
+      "page": 101
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 4500,
+      "fees": 136000,
+      "total": 141000,
+      "page": 101
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Bláthnaid Bergin",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 400,
+      "fees": 87000,
+      "total": 87000,
+      "page": 101,
+      "partYear": "Joined the board 24 February 2025"
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Tracy Clarke",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 600,
+      "fees": 138000,
+      "total": 139000,
+      "page": 101
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 1600,
+      "fees": 142000,
+      "total": 144000,
+      "page": 101
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Dame Vivienne Cox",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 2300,
+      "fees": 128000,
+      "total": 130000,
+      "page": 101
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 1600,
+      "fees": 132000,
+      "total": 134000,
+      "page": 101
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Asmita Dubey",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 500,
+      "fees": 98000,
+      "total": 99000,
+      "page": 101
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 1000,
+      "fees": 102000,
+      "total": 103000,
+      "page": 101
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Matt Shattock",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 1000,
+      "fees": 60000,
+      "total": 61000,
+      "page": 101,
+      "partYear": "Joined the board 1 June 2025"
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Alan Stewart",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "pensionBenefits": 300,
+      "fees": 43000,
+      "total": 43000,
+      "page": 101,
+      "partYear": "Joined the board 1 September 2024"
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 1200,
+      "fees": 142000,
+      "total": 143000,
+      "page": 101
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Bryan Supran",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 1400,
+      "fees": 0,
+      "total": 1000,
+      "page": 101,
+      "partYear": "Took no fee; left the board 25 February 2025"
+     }
+    },
+    "role": "Former Non-Executive Director"
+   }
+  ]
+ },
  "halma-plc": {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.halma.com/~/media/Files/H/Halma/Corp-V2/reports-and-presentations/reports/2026/annual-report/halma-plc-annual-report-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -7764,7 +8305,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.hiscoxgroup.com/sites/group/files/documents/2026-03/CHAPTER%204_Remuneration.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -8082,7 +8623,7 @@ export const annualReports = {
   "yearEnd": "2025-12-27",
   "currency": "GBP",
   "sourceUrl": "https://www.howdenjoinerygroupplc.com/docs/librariesprovider25/archives/annual-reports/2025-annual-report.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -8329,7 +8870,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.hsbc.com/-/files/hsbc/investors/hsbc-results/2025/annual/pdfs/hsbc-holdings-plc/260225-annual-report-and-accounts-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -8633,7 +9174,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.icgam.com/wp-content/uploads/2026/06/ICG-Annual-Report-and-Accounts-2026_BW.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -8719,7 +9260,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/annual-report/2025/directors-remuneration-report-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -8950,7 +9491,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.informa.com/globalassets/documents/investor-relations/2026/informa-annual-report-2025-governance.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -9206,7 +9747,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.iairgroup.com/media/rgcmmbcp/iag-directors-remuneration-report-2025-1.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -9243,7 +9784,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.intertek.com/siteassets/investors/2026/ara/intertek-annual-report--accounts-2025-combined.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -9539,7 +10080,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://investors.ithacaenergy.com/sites/ithaca-ir/files/2026-04/2025-annual-report-interactive-pdf.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -9764,7 +10305,7 @@ export const annualReports = {
   "yearEnd": "2026-01-31",
   "currency": "GBP",
   "sourceUrl": "https://reports.ticker.app/213800HROV6Y9MUU8375/2026-05-20/NI-000145270.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -10013,7 +10554,7 @@ export const annualReports = {
   "yearEnd": "2026-01-31",
   "currency": "GBP",
   "sourceUrl": "https://www.kingfisher.com/~/media/Files/K/Kingfisher-Plc/Universal/investors/result-reports-presentation/2026/2526-annual-report-and-accounts.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -10231,7 +10772,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://content.landsec.com/media/kqml0uxw/landsec-annual-report-2026-interactive.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -10485,7 +11026,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://group.legalandgeneral.com/asset/49512b/globalassets/group/reporting-hub/reports/2026/annual-report-and-accounts-2025/annual-reports-and-accounts-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -10808,7 +11349,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "USD",
   "sourceUrl": "https://ramad.bog.ge/s3/BogGroup/49872-Lion-Finance-Group-AR-25.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -11050,7 +11591,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2025/q4/2025-lbg-annual-report.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -11299,7 +11840,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.lseg.com/content/dam/lseg/en_us/documents/investor-relations/annual-reports/lseg-annual-report-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -11577,7 +12118,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.londonmetric.com/~/media/Files/L/londonmetric/results-and-presentations/presentation/annual-report-and-accounts-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -11839,7 +12380,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://group.mandg.com/~/media/Files/M/mandg-corp/corp/documents/investors/results-and-announcements/financial-results-reports-and-presentations-archive/2026/mgplc-annual-report-and-accounts-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -12071,7 +12612,7 @@ export const annualReports = {
   "yearEnd": "2026-03-28",
   "currency": "GBP",
   "sourceUrl": "https://corporate.marksandspencer.com/sites/marksandspencer/files/marksandspencer/annual-report/m-and-s-remuneration-overview-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -12333,7 +12874,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://reports.ticker.app/213800RGNXXZY2M7TR85/2026-03-23/NI-000141447.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -12560,7 +13101,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "EUR",
   "sourceUrl": "https://www.metlen.com/media/jf0azh1w/metlen_iar25-signed.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -12739,11 +13280,279 @@ export const annualReports = {
    }
   ]
  },
+ "national-grid": {
+  "yearEnd": "2026-03-31",
+  "currency": "GBP",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1004315/000100431526000006/nggtf-20260331.htm",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
+  "vote": null,
+  "gaps": [],
+  "people": [
+   {
+    "name": "Zoë Yujnovich",
+    "type": "executive",
+    "years": {
+     "2026": {
+      "year": 2026,
+      "salary": 758000,
+      "bonus": 1126000,
+      "pensionBenefits": 4585000,
+      "total": 6469000,
+      "page": 111,
+      "partYear": "Joined the board 1 September 2025, Chief Executive from 17 November 2025; includes buy-out awards. The pay ratio covers both chief executives.",
+      "payRatio": 52
+     }
+    },
+    "role": "Chief Executive"
+   },
+   {
+    "name": "Andy Agg",
+    "type": "executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "salary": 773000,
+      "bonus": 874000,
+      "ltip": 2134000,
+      "pensionBenefits": 118000,
+      "total": 3899000,
+      "page": 111,
+      "corrects": true
+     },
+     "2026": {
+      "year": 2026,
+      "salary": 811000,
+      "bonus": 1131000,
+      "ltip": 2799000,
+      "pensionBenefits": 118000,
+      "total": 4859000,
+      "page": 111
+     }
+    },
+    "role": "Chief Financial Officer"
+   },
+   {
+    "name": "John Pettigrew",
+    "type": "executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "salary": 1175000,
+      "bonus": 1349000,
+      "ltip": 3783000,
+      "pensionBenefits": 181000,
+      "total": 6488000,
+      "page": 111,
+      "corrects": true
+     },
+     "2026": {
+      "year": 2026,
+      "salary": 768000,
+      "bonus": 1094000,
+      "pensionBenefits": 131000,
+      "total": 1993000,
+      "page": 111,
+      "partYear": "Left the board 16 November 2025"
+     }
+    },
+    "role": "Former Chief Executive"
+   },
+   {
+    "name": "Paula Rosput Reynolds",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 51000,
+      "fees": 724000,
+      "total": 775000,
+      "page": 122
+     },
+     "2026": {
+      "year": 2026,
+      "pensionBenefits": 50000,
+      "fees": 753000,
+      "total": 803000,
+      "page": 122
+     }
+    },
+    "role": "Chair"
+   },
+   {
+    "name": "Anne Robinson",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 1000,
+      "fees": 121000,
+      "total": 123000,
+      "page": 122
+     },
+     "2026": {
+      "year": 2026,
+      "pensionBenefits": 2000,
+      "fees": 133000,
+      "total": 135000,
+      "page": 122
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Earl Shipp",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 7000,
+      "fees": 129000,
+      "total": 136000,
+      "page": 122
+     },
+     "2026": {
+      "year": 2026,
+      "pensionBenefits": 6000,
+      "fees": 139000,
+      "total": 145000,
+      "page": 122
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Iain Mackay",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 40000,
+      "fees": 158000,
+      "total": 198000,
+      "page": 122
+     },
+     "2026": {
+      "year": 2026,
+      "pensionBenefits": 0,
+      "fees": 164000,
+      "total": 165000,
+      "page": 122
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Ian Livingston",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 1000,
+      "fees": 189000,
+      "total": 190000,
+      "page": 122
+     },
+     "2026": {
+      "year": 2026,
+      "pensionBenefits": 1000,
+      "fees": 199000,
+      "total": 199000,
+      "page": 122
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Jacqui Ferguson",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 3000,
+      "fees": 123000,
+      "total": 126000,
+      "page": 122
+     },
+     "2026": {
+      "year": 2026,
+      "pensionBenefits": 2000,
+      "fees": 136000,
+      "total": 138000,
+      "page": 122
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Jonathan Silver",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 4000,
+      "fees": 120000,
+      "total": 124000,
+      "page": 122
+     },
+     "2026": {
+      "year": 2026,
+      "pensionBenefits": 2000,
+      "fees": 131000,
+      "total": 133000,
+      "page": 122
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Martha Wyrsch",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 10000,
+      "fees": 134000,
+      "total": 145000,
+      "page": 122
+     },
+     "2026": {
+      "year": 2026,
+      "pensionBenefits": 11000,
+      "fees": 146000,
+      "total": 157000,
+      "page": 122
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Tony Wood",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 6000,
+      "fees": 118000,
+      "total": 124000,
+      "page": 122
+     },
+     "2026": {
+      "year": 2026,
+      "pensionBenefits": 5000,
+      "fees": 133000,
+      "total": 137000,
+      "page": 122
+     }
+    },
+    "role": "Non-Executive Director"
+   }
+  ]
+ },
  "natwest-group": {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/annual-reports/ar-2025/governance-and-remuneration-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -13026,7 +13835,7 @@ export const annualReports = {
   "yearEnd": "2026-01-31",
   "currency": "GBP",
   "sourceUrl": "https://www.nextplc.co.uk/~/media/Files/N/next-plc-v4/about-next/annual-report-and-accounts-jan-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 89.96,
    "url": "https://www.nextplc.co.uk/investors/shareholder-information/company-meetings",
@@ -13320,7 +14129,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://plc.pearson.com/sites/pearson-corp/files/annual-reports/2025/directors-remuneration-report-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -13580,7 +14389,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://assets.pershingsquareholdings.com/wp-content/uploads/2026/02/18175039/Pershing-Square-Holdings-Ltd.-2025-Annual-Report.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -13717,7 +14526,7 @@ export const annualReports = {
   "yearEnd": "2026-04-30",
   "currency": "GBP",
   "sourceUrl": "https://www.pctannualhighlights.co.uk/static/literature/PCTT_Annual_Report_2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -13846,7 +14655,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "USD",
   "sourceUrl": "https://www.prudentialplc.com/content/dam/prudential-plc/investor/results-and-reports/all-reports/2025/Prudential%20plc%202025%20Form%2020-F.pdf.coredownload.inline.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -14109,7 +14918,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/bltc5d085f4344b7fcb/69c29f0ba17ac7c83918f661/Remuneration_Report_2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -14385,7 +15194,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.relx.com/~/media/Files/R/RELX-Group/documents/reports/annual-reports/relx-2025-annual-report.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -14619,7 +15428,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.rentokil-initial.com/~/media/Files/R/Rentokil/documents/annual-reports/rentokil-ar25.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -14867,11 +15676,100 @@ export const annualReports = {
    }
   ]
  },
+ "rio-tinto": {
+  "yearEnd": "2025-12-31",
+  "currency": "GBP",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
+  "vote": null,
+  "gaps": [
+   "Dominic Barton",
+   "Dean Dalla Valle",
+   "Simon Henry",
+   "Kaisa Hietala",
+   "Sam Laidlaw",
+   "Susan Lloyd-Hurwitz",
+   "Martina Merz",
+   "Jennifer Nason",
+   "Joc O'Rourke",
+   "Sharon Thorne",
+   "Ngaire Woods",
+   "Ben Wyatt"
+  ],
+  "people": [
+   {
+    "name": "Simon Trott",
+    "type": "executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "salary": 472000,
+      "bonus": 704000,
+      "pensionBenefits": 702000,
+      "total": 1878000,
+      "page": 131,
+      "partYear": "From appointment on 25 August 2025. The pay ratio covers both chief executives.",
+      "payRatio": 23
+     }
+    },
+    "role": "Chief Executive"
+   },
+   {
+    "name": "Jakob Stausholm",
+    "type": "executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "salary": 1277000,
+      "bonus": 1272000,
+      "ltip": 678000,
+      "pensionBenefits": 347000,
+      "total": 3574000,
+      "page": 131
+     },
+     "2025": {
+      "year": 2025,
+      "salary": 891000,
+      "bonus": 1085000,
+      "pensionBenefits": 234000,
+      "total": 2210000,
+      "page": 131,
+      "partYear": "Left the board 24 August 2025"
+     }
+    },
+    "role": "Former Chief Executive"
+   },
+   {
+    "name": "Peter Cunningham",
+    "type": "executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "salary": 756000,
+      "bonus": 753000,
+      "ltip": 68000,
+      "pensionBenefits": 150000,
+      "total": 1727000,
+      "page": 131
+     },
+     "2025": {
+      "year": 2025,
+      "salary": 780000,
+      "bonus": 932000,
+      "pensionBenefits": 139000,
+      "total": 1851000,
+      "page": 131
+     }
+    },
+    "role": "Chief Financial Officer"
+   }
+  ]
+ },
  "rolls-royce": {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.rolls-royce.com/~/media/Files/R/Rolls-Royce/documents/annual-report/2026/2025-annual-report.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 98.38,
    "url": "https://www.rolls-royce.com/~/media/Files/R/Rolls-Royce/documents/annual-report/2026/rr-agm-poll-results.pdf",
@@ -15147,7 +16045,7 @@ export const annualReports = {
   "yearEnd": "2026-02-28",
   "currency": "GBP",
   "sourceUrl": "https://corporate.sainsburys.co.uk/media/z01g231u/j-sainsbury-plc-annual-report-and-financial-statements-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -15386,7 +16284,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://media.bailliegifford.com/mws/cnehpzpb/20260528141153-annual-report-2026-web-interactive.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -15560,7 +16458,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.segro.com/media/kbshtxbq/segro_annual-report-accounts-2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -15772,7 +16670,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.severntrent.com/content/dam/stw-plc/fy-results-26/governance-report-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -15980,7 +16878,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.shell.com/investors/results-and-reporting/annual-report/_jcr_content/root/main/section_2113846431/link_list/links/item0.stream/1774544186011/5727c329a58b5eb7a54442c0a03f562a5aef1159/shell-annual-report-2025-interactive.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -16251,7 +17149,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "USD",
   "sourceUrl": "https://reports.ticker.app/213800ZTMDN8S67S1H61/2026-03-16/NI-000140829.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -16542,7 +17440,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.sse.com/media/gugb5kyl/sse_ar26_interactive_18mb.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -16821,7 +17719,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.sjp.co.uk/sites/sjp-corp/files/SJP/shareholders/reports-presentations-webcasts/2026/SJP_AR_2025.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -17082,7 +17980,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://library.standardlife.co.uk/annual-report-and-accounts-2025-spread.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -17388,7 +18286,7 @@ export const annualReports = {
   "yearEnd": "2026-02-28",
   "currency": "GBP",
   "sourceUrl": "https://www.tescoplc.com/media/gmylxjfw/tesco_ar26_interactive.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -17649,11 +18547,258 @@ export const annualReports = {
    }
   ]
  },
+ "unilever": {
+  "yearEnd": "2025-12-31",
+  "currency": "EUR",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/217410/000021741026000007/ul-20251231.htm",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
+  "vote": null,
+  "gaps": [],
+  "people": [
+   {
+    "name": "Fernando Fernandez",
+    "type": "executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "salary": 1175000,
+      "bonus": 1720000,
+      "ltip": 1478000,
+      "pensionBenefits": 751000,
+      "total": 5124000,
+      "page": 96,
+      "partYear": "As Chief Financial Officer"
+     },
+     "2025": {
+      "year": 2025,
+      "salary": 1711000,
+      "bonus": 1752000,
+      "ltip": 1791000,
+      "pensionBenefits": 374000,
+      "total": 5628000,
+      "page": 96,
+      "partYear": "Chief Financial Officer until 28 February 2025, then Chief Executive. The pay ratio covers both chief executives.",
+      "payRatio": 62
+     }
+    },
+    "role": "Chief Executive Officer"
+   },
+   {
+    "name": "Srinivas Phatak",
+    "type": "executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "salary": 343000,
+      "bonus": 288000,
+      "ltip": 686000,
+      "pensionBenefits": 224000,
+      "total": 1541000,
+      "page": 96,
+      "partYear": "From appointment on 16 September 2025"
+     }
+    },
+    "role": "Chief Financial Officer"
+   },
+   {
+    "name": "Hein Schumacher",
+    "type": "executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "salary": 1850000,
+      "bonus": 3386000,
+      "pensionBenefits": 316000,
+      "total": 5552000,
+      "page": 96
+     },
+     "2025": {
+      "year": 2025,
+      "salary": 308000,
+      "bonus": 324000,
+      "total": 632000,
+      "page": 96,
+      "partYear": "Stepped down 1 March 2025"
+     }
+    },
+    "role": "Former Chief Executive Officer"
+   },
+   {
+    "name": "Ian Meakins",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "fees": 778000,
+      "total": 778000,
+      "page": 102,
+      "corrects": true
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 10000,
+      "fees": 829000,
+      "total": 839000,
+      "page": 102
+     }
+    },
+    "role": "Chair"
+   },
+   {
+    "name": "Adrian Hennah",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "fees": 171000,
+      "total": 171000,
+      "page": 102
+     },
+     "2025": {
+      "year": 2025,
+      "fees": 184000,
+      "total": 184000,
+      "page": 102
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Andrea Jung",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "fees": 218000,
+      "total": 218000,
+      "page": 102
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 27000,
+      "fees": 74000,
+      "total": 101000,
+      "page": 102,
+      "partYear": "Left the board May 2025"
+     }
+    },
+    "role": "Former Non-Executive Director"
+   },
+   {
+    "name": "Susan Kilsby",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "fees": 169000,
+      "total": 169000,
+      "page": 102
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 75000,
+      "fees": 225000,
+      "total": 300000,
+      "page": 102
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Ruby Lu",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "fees": 157000,
+      "total": 157000,
+      "page": 102
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 70000,
+      "fees": 173000,
+      "total": 243000,
+      "page": 102
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Judith McKenna",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "fees": 125000,
+      "total": 125000,
+      "page": 102
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 119000,
+      "fees": 178000,
+      "total": 297000,
+      "page": 102
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Nelson Peltz",
+    "type": "non-executive",
+    "years": {
+     "2024": {
+      "year": 2024,
+      "fees": 136000,
+      "total": 136000,
+      "page": 102
+     },
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 40000,
+      "fees": 143000,
+      "total": 183000,
+      "page": 102
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Benoît Potier",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 17000,
+      "fees": 173000,
+      "total": 190000,
+      "page": 102
+     }
+    },
+    "role": "Non-Executive Director"
+   },
+   {
+    "name": "Zoe Yujnovich",
+    "type": "non-executive",
+    "years": {
+     "2025": {
+      "year": 2025,
+      "pensionBenefits": 1000,
+      "fees": 136000,
+      "total": 137000,
+      "page": 102
+     }
+    },
+    "role": "Non-Executive Director"
+   }
+  ]
+ },
  "united-utilities": {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.unitedutilities.com/globalassets/documents/pdf/integrated-annual-report-2026/download",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -17892,7 +19037,7 @@ export const annualReports = {
   "yearEnd": "2026-03-31",
   "currency": "GBP",
   "sourceUrl": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2026/vodafone-form-20-f-2026.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -18219,7 +19364,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://www.global.weir/globalassets/investors/reporting-centre/2026/annual-report/weir-2025-annual-report.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -18430,7 +19575,7 @@ export const annualReports = {
   "yearEnd": "2026-02-26",
   "currency": "GBP",
   "sourceUrl": "https://cdn.whitbread.co.uk/media/2026/05/Whitbread-PLC-Annual-Report-and-Accounts-2025-26.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": null,
   "gaps": [],
   "people": [
@@ -18692,7 +19837,7 @@ export const annualReports = {
   "yearEnd": "2025-12-31",
   "currency": "GBP",
   "sourceUrl": "https://cdn.wpp.com/image/upload/v1778702350/ac23glqkrihfpjrwqsy1.pdf",
-  "checkedAt": "2026-12-24T07:13:53.883Z",
+  "checkedAt": "2026-12-24T11:40:34.913Z",
   "vote": {
    "pct": 75.84,
    "url": "https://cdn.wpp.com/image/upload/v1778757233/shal0yjwh1upygdkdqpq.pdf",
