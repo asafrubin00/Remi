@@ -426,3 +426,11 @@ n p84 Tim Cruttenden | Senior Independent Director | 2026 f41200 = 41200 | 2025 
 n p84 Charles Park | Non-Executive Director | 2026 f37000 o288 = 37288 | 2025 f36000 = 36000
 n p84 Stephen White | Non-Executive Director | 2026 f37000 = 37000 | 2025 f36000 = 36000
 n p84 Adiba Ighodaro | Non-Executive Director | 2026 f37000 o134 = 37134 | 2025 f14908 = 14908 (Appointed 3 December 2024)
+@pershing-square-holdings 2025-12-31 GBP 1
+n p47 Rupert Morley | Chairman | 2025 f140000 = 140000 | 2024 f113273 = 113273 (Became Chairman 8 May 2024)
+n p47 Bronwyn Curtis | Former Non-Executive Director | 2025 f30000 = 30000 (Left the board 1 May 2025) | 2024 f90000 = 90000
+n p47 Charlotte Denton | Non-Executive Director | 2025 f86250 = 86250 | 2024 f53448 = 53448 (Joined the board 8 May 2024)
+n p47 Andrew Henton | Non-Executive Director | 2025 f90000 = 90000 | 2024 f90000 = 90000
+n p47 Tope Lawani | Former Non-Executive Director | 2025 f25000 = 25000 (Left the board 1 May 2025) | 2024 f75000 = 75000
+n p47 Bilge Ogut | Non-Executive Director | 2025 f33488 = 33488 (Joined the board 5 August 2025)
+n p47 Jean-Baptiste Wautier | Non-Executive Director | 2025 f51956 = 51956 (Joined the board 1 May 2025)
