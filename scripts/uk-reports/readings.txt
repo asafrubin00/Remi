@@ -434,3 +434,29 @@ n p47 Andrew Henton | Non-Executive Director | 2025 f90000 = 90000 | 2024 f90000
 n p47 Tope Lawani | Former Non-Executive Director | 2025 f25000 = 25000 (Left the board 1 May 2025) | 2024 f75000 = 75000
 n p47 Bilge Ogut | Non-Executive Director | 2025 f33488 = 33488 (Joined the board 5 August 2025)
 n p47 Jean-Baptiste Wautier | Non-Executive Director | 2025 f51956 = 51956 (Joined the board 1 May 2025)
+@metlen-energy-and-metals 2025-12-31 EUR 1000 ratio 181 p325
+e p321 Evangelos Mytilineos | Chairman & CEO | 2025 s0 o64 l4382 = 4447 (Covers 4 August to 31 December 2025, from the London listing)
+e p321 Christos Gavalas | Chief Treasury & IR Officer | 2025 s216 o6 o39 l502 = 762 (Covers 4 August to 31 December 2025, from the London listing)
+n p321 Ioannis Petrides | Non-Executive Director | 2025 f65 = 65 (Covers 4 August to 31 December 2025, from the London listing)
+n p321 Anthony Bartzokas | Non-Executive Director | 2025 f46 = 46 (Covers 4 August to 31 December 2025, from the London listing)
+n p321 Philippe Henry | Non-Executive Director | 2025 f48 = 48 (Covers 4 August to 31 December 2025, from the London listing)
+n p321 Xenia Kazoli | Non-Executive Director | 2025 f52 = 52 (Covers 4 August to 31 December 2025, from the London listing)
+n p321 Michael Kumar | Non-Executive Director | 2025 f42 = 42 (Covers 4 August to 31 December 2025, from the London listing)
+n p321 Konstantina Mavraki | Non-Executive Director | 2025 f48 = 48 (Covers 4 August to 31 December 2025, from the London listing)
+n p321 Fiona Paulus | Non-Executive Director | 2025 f48 = 48 (Covers 4 August to 31 December 2025, from the London listing)
+n p321 Spiro Youakim | Non-Executive Director | 2025 f52 = 52 (Covers 4 August to 31 December 2025, from the London listing)
+n p321 Jamie Lowry | Non-Executive Director | 2025 f42 = 42 (Covers 4 August to 31 December 2025, from the London listing)
+n p321 Katherine Smith | Non-Executive Director | 2025 f17 = 17 (Fees began 1 November 2025)
+@vodafone 2026-03-31 GBP 1000 ratio 131 p124 add
+n p123 Jean-François van Boxmeer | Chair | 2026 f683 o34 = 717 | 2025 f650 o31 = 681
+n p123 Simon Segars | Senior Independent Director | 2026 f193 o15 = 208 | 2025 f150 o105 = 255
+n p123 Stephen A. Carter CBE | Non-Executive Director | 2026 f135 o3 = 138 | 2025 f115 o4 = 119
+n p123 Delphine Ernotte Cunci | Non-Executive Director | 2026 f135 o6 = 141 | 2025 f115 o5 = 120
+n p123 Michel Demaré | Non-Executive Director | 2026 f138 o11 = 149 | 2025 f115 o5 = 120
+n p123 Simon Dingemans | Non-Executive Director | 2026 f152 o4 = 156 | 2025 f29 = 29
+n p123 Hatem Dowidar | Non-Executive Director | 2026 f0 o5 = 5 (Takes no fee for this role) | 2025 f0 o4 = 4 (Takes no fee for this role)
+n p123 Deborah Kerr | Non-Executive Director | 2026 f138 o15 = 153 | 2025 f115 o10 = 125
+n p123 Amparo Moraleda | Non-Executive Director | 2026 f185 o11 = 196 | 2025 f185 o11 = 196
+n p123 Anne-Françoise Nesmes | Non-Executive Director | 2026 f101 o9 = 110 (Joined the board 29 July 2025)
+n p123 Christine Ramon | Non-Executive Director | 2026 f138 o10 = 148 | 2025 f115 o15 = 130
+n p123 David Nish | Former Non-Executive Director | 2026 f62 o15 = 77 (Left the board 29 July 2025) | 2025 f190 o20 = 210

@@ -37,7 +37,7 @@ for (const [id, item] of Object.entries(verified)) {
     if (row.year === reportYear || !person.role) person.role = row.role;
     const { salary, bonus, ltip, pensionBenefits, fees, total, page, partYear, year } = row;
     const figures = Object.fromEntries(Object.entries({ year, salary, bonus, ltip, pensionBenefits, fees, total, page, partYear }).filter(([, value]) => value != null));
-    if (row.type === "executive" && year === reportYear && item.payRatio?.median && /^(?:group |interim )*(?:ceo|chief executive)/i.test(row.role)) figures.payRatio = item.payRatio.median;
+    if (row.type === "executive" && year === reportYear && item.payRatio?.median && /^(?:chairman (?:&|and) )?(?:group |interim )*(?:ceo|chief executive)/i.test(row.role)) figures.payRatio = item.payRatio.median;
     if (known.length === 1 && year === seedYear) {
       const old = known[0];
       const oldTotal = old.totalCompensation ?? old.totalFees;
